@@ -1,0 +1,5973 @@
+[
+  {
+    "abbreviation": "4A1K",
+    "full_name": "4 Aces and 1 King",
+    "zh_full_name": "4 Aces和1 King",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ACD",
+    "full_name": "Automatic Call Distribution",
+    "zh_full_name": "自动呼叫分配",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ACT",
+    "full_name": "Activity Area",
+    "zh_full_name": "活动区域",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ACV",
+    "full_name": "Average Customer Value",
+    "zh_full_name": "平均客户价值",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "AHT",
+    "full_name": "Average Handling Time",
+    "zh_full_name": "平均处理时长",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "AHT",
+    "full_name": "Average Handle Time",
+    "zh_full_name": "平均处理时长",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "A&K",
+    "full_name": "Aces &amp; Kings",
+    "zh_full_name": "Aces 和 Kings",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ASAP",
+    "full_name": "AfterSales Application",
+    "zh_full_name": "售后应用",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ASQ",
+    "full_name": "Available Stock Quantity",
+    "zh_full_name": "可用库存数量",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ASSQ",
+    "full_name": "Assigned Sales Space Quantity",
+    "zh_full_name": "分配销售空间数量",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ATL",
+    "full_name": "Authority to Leave",
+    "zh_full_name": "授权放置",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ATV",
+    "full_name": "Average Transaction Value",
+    "zh_full_name": "平均交易额",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "AWOT",
+    "full_name": "Älmhult Web Operations Team",
+    "zh_full_name": "厄姆胡尔特Web运营团队",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "AWS",
+    "full_name": "Average Weekly Sold",
+    "zh_full_name": "平均每周销量",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BAT",
+    "full_name": "Business Acceptance Test",
+    "zh_full_name": "业务验收测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BC",
+    "full_name": "Business Capability",
+    "zh_full_name": "业务能力",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BCA",
+    "full_name": "Business Capability Area",
+    "zh_full_name": "业务能力域",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BCI",
+    "full_name": "Business Configuration Implementation",
+    "zh_full_name": "业务 员工餐厅nfiguration Implementation",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BCM",
+    "full_name": "Business Customer Master",
+    "zh_full_name": "企业客户主数据",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BCOL",
+    "full_name": "Breakout content order list",
+    "zh_full_name": "分组内容订单列表",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BIA",
+    "full_name": "Business Impact Assessment",
+    "zh_full_name": "业务影响评估",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BIRA",
+    "full_name": "Business Impact Risk Assessment",
+    "zh_full_name": "业务影响风险评估",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BN",
+    "full_name": "Business Navigation",
+    "zh_full_name": "业务 导航",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BOH",
+    "full_name": "Base On Hand",
+    "zh_full_name": "基础现有库存",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BRP",
+    "full_name": "Big Room Planning",
+    "zh_full_name": "Big Room 规划",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BRS",
+    "full_name": "Business Requirements Specification",
+    "zh_full_name": "业务需求规格说明",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BSC",
+    "full_name": "Balanced Scorecard",
+    "zh_full_name": "平衡计分卡",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BSW",
+    "full_name": "Business Solution Walkthrough",
+    "zh_full_name": "业务解决方案走查",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BTI",
+    "full_name": "Breath-Taking Item",
+    "zh_full_name": "爆款商品",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BTS",
+    "full_name": "Back To Stock",
+    "zh_full_name": "回到库存",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BU",
+    "full_name": "Business Unit",
+    "zh_full_name": "业务单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BV",
+    "full_name": "Business Validation",
+    "zh_full_name": "业务 验证",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CA",
+    "full_name": "Core Area",
+    "zh_full_name": "核心区域",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CAL",
+    "full_name": "Commercial Activity Leader",
+    "zh_full_name": "员工餐厅mmercial 活动 负责人",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CATS",
+    "full_name": "Card Transaction Services",
+    "zh_full_name": "银行卡交易服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CBD",
+    "full_name": "Corporate Base Data",
+    "zh_full_name": "企业基础数据",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CBS",
+    "full_name": "Catalogue briefing process",
+    "zh_full_name": "目录简报流程",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "C&C",
+    "full_name": "Click & Collect",
+    "zh_full_name": "线上下单门店自提",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CC",
+    "full_name": "Cash & carry",
+    "zh_full_name": "现购自运",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CCA",
+    "full_name": "Customer Centric Approach",
+    "zh_full_name": "以客户为中心的方法",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CCB",
+    "full_name": "Change Control Board",
+    "zh_full_name": "变更控制委员会",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CCD",
+    "full_name": "Central Customer Distribution",
+    "zh_full_name": "Central 客户 配送",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CDA",
+    "full_name": "Content Delivery Asset",
+    "zh_full_name": "员工餐厅ntent 配送 Asset",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CDC",
+    "full_name": "Customer Distribution Centre",
+    "zh_full_name": "客户配送中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CDO",
+    "full_name": "Customer Distribution Operations",
+    "zh_full_name": "客户配送运营",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CDOS",
+    "full_name": "Customer Distribution Order Service",
+    "zh_full_name": "客户配送订单服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CDU",
+    "full_name": "Customer Distribution Unit",
+    "zh_full_name": "客户配送单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CEC",
+    "full_name": "Customer Experience Co-worker",
+    "zh_full_name": "客户体验 员工餐厅-worker",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CEM",
+    "full_name": "Common Exchange Model",
+    "zh_full_name": "通用交换模型",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CEP",
+    "full_name": "Country Establishment Plan",
+    "zh_full_name": "国家建立计划",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CFB",
+    "full_name": "Customer Fulfillment Backbone",
+    "zh_full_name": "客户履约骨干",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CFF",
+    "full_name": "Customer Fulfillment",
+    "zh_full_name": "客户履约",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CGR",
+    "full_name": "Commercial Growth Reviews",
+    "zh_full_name": "员工餐厅mmercial 增长回顾s",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CIA",
+    "full_name": "Customer Item Availability",
+    "zh_full_name": "客户商品可得性",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CIA",
+    "full_name": "Confidentiality, Integrity and Availability",
+    "zh_full_name": "员工餐厅nfidentiality, Integrity和可得性",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CIAM",
+    "full_name": "Customer Identity Access Management",
+    "zh_full_name": "客户身份访问管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CIF",
+    "full_name": "Critical Information Flow",
+    "zh_full_name": "Critical Info退货授权tion 流程",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CISAN",
+    "full_name": "Center In Shape As New",
+    "zh_full_name": "中心 In Shape As New",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CJP",
+    "full_name": "Customer Journey Point",
+    "zh_full_name": "客户旅程触点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CLA",
+    "full_name": "Common Landing Area",
+    "zh_full_name": "通用落地区",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CMF",
+    "full_name": "Center Management Function",
+    "zh_full_name": "中心 管理 功能",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CMP",
+    "full_name": "Customer Meeting Points",
+    "zh_full_name": "客户会面点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CMS",
+    "full_name": "Content Management System",
+    "zh_full_name": "员工餐厅ntent 管理 系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CMWP",
+    "full_name": "Custom Made Wallpanel",
+    "zh_full_name": "定制墙板",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CMWT",
+    "full_name": "Custom Made Worktop",
+    "zh_full_name": "定制台面",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CNP",
+    "full_name": "Card Not Present",
+    "zh_full_name": "无卡交易",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CNS",
+    "full_name": "Cargo Network Services",
+    "zh_full_name": "Cargo 网络 Services",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CoD",
+    "full_name": "Cash on Delivery",
+    "zh_full_name": "Cash on 配送",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "COF",
+    "full_name": "Critical Order Flow",
+    "zh_full_name": "Critical O零售方向er 流程",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "COP",
+    "full_name": "Central Order Point",
+    "zh_full_name": "Central O零售方向er 点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "COPQ",
+    "full_name": "Cost of Poor Quality",
+    "zh_full_name": "员工餐厅st的Poor 质量",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CoS",
+    "full_name": "Customer Order System",
+    "zh_full_name": "客户订单系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CP",
+    "full_name": "Collection Point",
+    "zh_full_name": "员工餐厅llection 点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CPI",
+    "full_name": "Consumer Price Index",
+    "zh_full_name": "消费者价格指数",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CPP",
+    "full_name": "Card Payment Platform",
+    "zh_full_name": "银行卡支付平台",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CPS",
+    "full_name": "Customer Picking Service",
+    "zh_full_name": "客户拣货服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CPU",
+    "full_name": "Central Processing Unit",
+    "zh_full_name": "Central Processing 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CPU",
+    "full_name": "Central Parcel Unit",
+    "zh_full_name": "Central Parcel 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CPV",
+    "full_name": "Capacity Planning Variance",
+    "zh_full_name": "Capacity 规划 Variance",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CQ",
+    "full_name": "ClearQuest",
+    "zh_full_name": "ClearQuest 任务跟踪工具",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CR",
+    "full_name": "Change Request",
+    "zh_full_name": "变更 Request",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CRA",
+    "full_name": "Country Range Application",
+    "zh_full_name": "员工餐厅untry 范围 Application",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CRC",
+    "full_name": "Co-worker Raising a Concern",
+    "zh_full_name": "员工餐厅-worker Raising 员工餐厅ncern",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CRG",
+    "full_name": "Co-worker Resource Group",
+    "zh_full_name": "同事资源小组",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CRS",
+    "full_name": "Common retail solution",
+    "zh_full_name": "通用零售解决方案",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "C&S",
+    "full_name": "Communication and Selling",
+    "zh_full_name": "员工餐厅mmunication和Selling",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CS",
+    "full_name": "The checkout services - everything needed to checkout at IKEA (not just ikea.com).",
+    "zh_full_name": "checkout services - everything needed到checkout at IKEA (not just ikea.员工餐厅m).",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CS",
+    "full_name": "Common Sales",
+    "zh_full_name": "员工餐厅mmon 销售",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CSC",
+    "full_name": "Customer Service Centre",
+    "zh_full_name": "客户服务中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CSDF",
+    "full_name": "Customer Service Data Foundation",
+    "zh_full_name": "客户服务数据基础",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CSE",
+    "full_name": "Customer & Sales Exploration",
+    "zh_full_name": "客户与销售探索",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CSI",
+    "full_name": "Customer Satisfaction Index",
+    "zh_full_name": "客户满意度指数",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CSM",
+    "full_name": "Consignment",
+    "zh_full_name": "寄售",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CTA",
+    "full_name": "Call To Action",
+    "zh_full_name": "行动号召",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CTL",
+    "full_name": "Canada Tax Location",
+    "zh_full_name": "加拿大税务地点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CTM",
+    "full_name": "Customer Transaction Management",
+    "zh_full_name": "客户交易管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CTQ",
+    "full_name": "Critical To Quality",
+    "zh_full_name": "Critical To 质量",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CUP",
+    "full_name": "Centre up-grade",
+    "zh_full_name": "中心 up-grade",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CWC",
+    "full_name": "Co-Worker Committee",
+    "zh_full_name": "同事委员会",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CWIS",
+    "full_name": "Central Warehousing Information Service",
+    "zh_full_name": "Central Warehousing Info退货授权tion 服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CWT",
+    "full_name": "Custom Worktop planning Tool",
+    "zh_full_name": "Custom Worktop planning 工具",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CY",
+    "full_name": "Current Year",
+    "zh_full_name": "当前年份",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DA",
+    "full_name": "Data Architecture",
+    "zh_full_name": "数据架构",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DC",
+    "full_name": "Distribution Centre",
+    "zh_full_name": "配送中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DC",
+    "full_name": "Distribution Center",
+    "zh_full_name": "配送中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DDC",
+    "full_name": "Direct Delivery Customer",
+    "zh_full_name": "直送客户",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DDD",
+    "full_name": "Democratic Design Days",
+    "zh_full_name": "Democratic 设计 Days",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DESQ",
+    "full_name": "Daily Expected Sales Quantity",
+    "zh_full_name": "Daily Expected 销售 Quantity",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DISC",
+    "full_name": "Discontinued",
+    "zh_full_name": "停售",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DMG",
+    "full_name": "Distribution Market Group",
+    "zh_full_name": "配送市场组",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DML",
+    "full_name": "Data Management Leader",
+    "zh_full_name": "数据管理负责人",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DMP",
+    "full_name": "Delivery Management Platform - a project of insourcing last mile delivery route planning in some markets.",
+    "zh_full_name": "配送管理平台 - project的insourcing last mile delivery route planning in some markets.",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DoD",
+    "full_name": "Definition of Done",
+    "zh_full_name": "Definition的Done",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DORS",
+    "full_name": "Define Optimal Replenishment Solution",
+    "zh_full_name": "Define Optimal Replenishment 解决方案",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DR",
+    "full_name": "Defect Report",
+    "zh_full_name": "Defect 报告",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DSM",
+    "full_name": "Delivery Service Management",
+    "zh_full_name": "配送服务管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DSP",
+    "full_name": "Demand Supply Planning",
+    "zh_full_name": "需求供应规划",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DWP",
+    "full_name": "Dimensions, Weights and Packaging",
+    "zh_full_name": "Dimensions, Weights和Packaging",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EA",
+    "full_name": "Enterprise Architecture",
+    "zh_full_name": "企业架构",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EBV",
+    "full_name": "Extended Business Validation",
+    "zh_full_name": "Extended 业务 验证",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ECO",
+    "full_name": "Express Check Out",
+    "zh_full_name": "快速结账",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EDM",
+    "full_name": "Enterprise Data Management",
+    "zh_full_name": "企业数据管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EDS",
+    "full_name": "End of Sales Date",
+    "zh_full_name": "停售日期",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EFT",
+    "full_name": "Electronic Fund Transfer",
+    "zh_full_name": "电子资金转账",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EMPU",
+    "full_name": "External Merchandise Pick Up",
+    "zh_full_name": "外部商品提货",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EMPU",
+    "full_name": "Full service are in stores with secondary building. Full name: External Merchandise Picking Unit",
+    "zh_full_name": "全服务 service are in stores带s快速结账ndary building. 全服务 name: 外部 Merchandise Picking 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EPR",
+    "full_name": "Extended Producer Responsibility",
+    "zh_full_name": "生产者延伸责任",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EPS",
+    "full_name": "Electronic Payments Service",
+    "zh_full_name": "Elec限时优惠nic Payments 服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ESG",
+    "full_name": "Environmental, Social and Governance",
+    "zh_full_name": "Environmental, Social和Governance",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ESG",
+    "full_name": "Environmental Social Governance",
+    "zh_full_name": "环境、社会与治理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ESP",
+    "full_name": "External Service Providers",
+    "zh_full_name": "外部 服务 Providers",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EXPUP",
+    "full_name": "External Pick Up Point",
+    "zh_full_name": "外部提货点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FAIR+",
+    "full_name": "Findability, Accessibility, Interoperability, Reusability. Used referring to DATA",
+    "zh_full_name": "Findability, Accessibility, Interoperability, Reusability. Used referring到DATA",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FCR",
+    "full_name": "First Contact Resolution",
+    "zh_full_name": "首次联系解决率",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "F&CS",
+    "full_name": "Fulfilment &amp; Core Services.",
+    "zh_full_name": "履约与核心服务.",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FCS",
+    "full_name": "Fulfilment &amp; Core Services",
+    "zh_full_name": "履约与核心服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FDP",
+    "full_name": "Fulfillment Development Process",
+    "zh_full_name": "履约开发流程",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FE",
+    "full_name": "Front End",
+    "zh_full_name": "Front 结束",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FF STO",
+    "full_name": "Fulfilment Store",
+    "zh_full_name": "履约门店",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FIP",
+    "full_name": "Fit In Progress",
+    "zh_full_name": "适配进行中",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FL",
+    "full_name": "Frontline",
+    "zh_full_name": "前线",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FLT",
+    "full_name": "Forklift Terminal",
+    "zh_full_name": "叉车终端",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FMM",
+    "full_name": "Free Market Message",
+    "zh_full_name": "Free 市场 Message",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FMS",
+    "full_name": "Fulfillment Management System",
+    "zh_full_name": "履约管理系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FOC",
+    "full_name": "Free of Charge",
+    "zh_full_name": "Free的Charge",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FPOC",
+    "full_name": "First Point Of Contact",
+    "zh_full_name": "First 联络点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FS",
+    "full_name": "Full Serve",
+    "zh_full_name": "全服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FT",
+    "full_name": "Retail Flight Tower",
+    "zh_full_name": "零售航班塔",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GIT",
+    "full_name": "Goods in Transit",
+    "zh_full_name": "在途货物",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GO",
+    "full_name": "Grand Opening",
+    "zh_full_name": "盛大开业",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GPA",
+    "full_name": "Global Project Approval",
+    "zh_full_name": "全局 项目 Approval",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GPR",
+    "full_name": "Generic Product",
+    "zh_full_name": "Generic 产品",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GPS",
+    "full_name": "Global Purchasing System",
+    "zh_full_name": "全局 Purchasing 系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GR",
+    "full_name": "Growth Review",
+    "zh_full_name": "增长回顾",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GROG",
+    "full_name": "Global Rollout Group",
+    "zh_full_name": "全局 Rollout Group",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GTT",
+    "full_name": "Third party vendor",
+    "zh_full_name": "第三方供应商",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GWG",
+    "full_name": "Good-Will Gesture",
+    "zh_full_name": "善意致意",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GWI",
+    "full_name": "Growth With Impact",
+    "zh_full_name": "Growth With 影响",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HCP",
+    "full_name": "Handle Customer Payment",
+    "zh_full_name": "Handle 客户 Payment",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HCS",
+    "full_name": "Happy Customer Score",
+    "zh_full_name": "Happy 客户 S员工餐厅re",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HDC",
+    "full_name": "Home Delivery Code",
+    "zh_full_name": "居家 配送 员工餐厅de",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HF",
+    "full_name": "Home Furnishings",
+    "zh_full_name": "家居用品",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HFA",
+    "full_name": "Home Furnishing Accessories",
+    "zh_full_name": "家居配件",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HFDB",
+    "full_name": "High Flow Distribution Centres",
+    "zh_full_name": "High 流程 配送中心s",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HSU",
+    "full_name": "Home Shopping Unit",
+    "zh_full_name": "居家 Shopping 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HUTI",
+    "full_name": "Help us to improve",
+    "zh_full_name": "Help us到improve",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IB",
+    "full_name": "IKEA Business",
+    "zh_full_name": "IKEA 业务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IBCM",
+    "full_name": "IKEA Business Capability Model",
+    "zh_full_name": "IKEA业务能力模型",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IBES",
+    "full_name": "Intermediate Basic E-commerce Solution",
+    "zh_full_name": "Intermediate Basic 电子商务 解决方案",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IBN",
+    "full_name": "IKEA Business Network - similar to IKEA Family, IBN is a loyalty program specifically for businesses.",
+    "zh_full_name": "IKEA商务网络 - similar到IKEA Family, IBN is loyalty program specifically用于businesses.",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IBS",
+    "full_name": "IKEA Business Solution",
+    "zh_full_name": "IKEA商业解决方案",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICAR",
+    "full_name": "IKEA Core Area Rule",
+    "zh_full_name": "IKEA 核心区域 规则",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICC",
+    "full_name": "IKEA Centers China",
+    "zh_full_name": "宜家中国购物中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICF",
+    "full_name": "Ingka Customer Foundation",
+    "zh_full_name": "Ingka 客户 基础",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICM",
+    "full_name": "IKEA Customer Master",
+    "zh_full_name": "IKEA客户主数据",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICMPP",
+    "full_name": "IKEA Common Market Penetration Plan",
+    "zh_full_name": "IKEA 员工餐厅mmon 市场渗透计划",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICOM",
+    "full_name": "IKEA Communications",
+    "zh_full_name": "宜家传播",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICOW",
+    "full_name": "IKEA Web Co-Worker Tool",
+    "zh_full_name": "IKEA Web 员工餐厅-Worker 工具",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICP",
+    "full_name": "IKEA Commerce Platform",
+    "zh_full_name": "IKEA商业平台",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICSS",
+    "full_name": "IKEA Customer Satisfaction Survey",
+    "zh_full_name": "IKEA 客户 SatiSalesForceaction Survey",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IDP",
+    "full_name": "Ingka Data Platform",
+    "zh_full_name": "Ingka 数据 平台",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IDSS",
+    "full_name": "IKEA Decision Support System",
+    "zh_full_name": "IKEA决策支持系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IF",
+    "full_name": "IKEA Food",
+    "zh_full_name": "宜家食品",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IFAC",
+    "full_name": "IKEA Franchise Advisory Council",
+    "zh_full_name": "宜家特许经营咨询委员会",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IG",
+    "full_name": "IKEA Group",
+    "zh_full_name": "宜家集团",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IGnA",
+    "full_name": "Identity Governance and Administration",
+    "zh_full_name": "身份 Governance和Administration",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IGP",
+    "full_name": "IKEA Group Policy",
+    "zh_full_name": "宜家集团 政策",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IGR",
+    "full_name": "IKEA Group Rule",
+    "zh_full_name": "宜家集团 规则",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IGS",
+    "full_name": "IKEA Group Standard",
+    "zh_full_name": "宜家集团标准",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IHP",
+    "full_name": "IKEA Home Planner",
+    "zh_full_name": "IKEA家居规划器",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IIS",
+    "full_name": "Inter IKEA Systems",
+    "zh_full_name": "宜家系统公司",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IKEA",
+    "full_name": "Ingvar Kamprad Elmtaryd Agunnaryd",
+    "zh_full_name": "英格瓦·坎普拉德·埃尔姆塔里德·阿根纳里德",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ILO",
+    "full_name": "Inventory Logistics",
+    "zh_full_name": "库存物流",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ILSE",
+    "full_name": "IKEA Local Service",
+    "zh_full_name": "IKEA 本地 服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IOS",
+    "full_name": "IKEA of Sweden",
+    "zh_full_name": "IKEA的Sweden",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IOSP",
+    "full_name": "IKEA Online Service Proxy",
+    "zh_full_name": "IKEA在线服务代理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IOWS",
+    "full_name": "IKEA Online Web Services",
+    "zh_full_name": "宜家在线Web服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IPEX",
+    "full_name": "IKEA Planning Experience",
+    "zh_full_name": "IKEA规划体验",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "iPOS",
+    "full_name": "IKEA point of sales",
+    "zh_full_name": "IKEA 销售点s",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IPQ",
+    "full_name": "Installation Price Quotation",
+    "zh_full_name": "Installation 价格 Quotation",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IPS",
+    "full_name": "Indoor Positioning System",
+    "zh_full_name": "Indoor 销售点标识itioning 系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IRD",
+    "full_name": "Interactive Room Design",
+    "zh_full_name": "Interactive Room 设计",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IRW",
+    "full_name": "IKEA Retail Web",
+    "zh_full_name": "IKEA零售网站",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ISAG",
+    "full_name": "IKEA Supply AG",
+    "zh_full_name": "IKEA供应公司",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ISDP",
+    "full_name": "Information Security and Data Privacy",
+    "zh_full_name": "Info退货授权tion Security和数据 Privacy",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ISL",
+    "full_name": "In-Store Logistics",
+    "zh_full_name": "In-门店 物流",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ISOM",
+    "full_name": "IKEA Sales Order Management",
+    "zh_full_name": "IKEA 销售订单管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ISP",
+    "full_name": "Information Sharing Principles",
+    "zh_full_name": "Info退货授权tion Sharing Principles",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ITA",
+    "full_name": "Immediate Take-Away",
+    "zh_full_name": "即买即走",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IT INC",
+    "full_name": "IT Incident",
+    "zh_full_name": "IT事件",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ITM",
+    "full_name": "IKEA Transport Management",
+    "zh_full_name": "IKEA运输管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IWF",
+    "full_name": "IKEA Web Frontend",
+    "zh_full_name": "IKEA网页前端",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IWOW",
+    "full_name": "IKEA Way of Working",
+    "zh_full_name": "IKEA工作方式",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "JIT",
+    "full_name": "Just in time picking",
+    "zh_full_name": "及时拣货",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "KCI",
+    "full_name": "Keep Customer Informed",
+    "zh_full_name": "Keep 客户 Informed",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "KPI",
+    "full_name": "Key Performance Indicator",
+    "zh_full_name": "关键绩效指标",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LAHR",
+    "full_name": "Life At Home Report",
+    "zh_full_name": "居家生活报告",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LCD",
+    "full_name": "Local Customer Distribution",
+    "zh_full_name": "本地 客户 配送",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LCM",
+    "full_name": "Lifecycle Management",
+    "zh_full_name": "Lifecycle 管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "L&D",
+    "full_name": "Learning and Development",
+    "zh_full_name": "Learning和开发",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LFDC",
+    "full_name": "Low Flow Distribution Centres",
+    "zh_full_name": "Low 流程 配送中心s",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LIA",
+    "full_name": "Legitimate Interest Assessment",
+    "zh_full_name": "Legitimate Interest Asses领域专家nt",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LL",
+    "full_name": "Lessons Learned",
+    "zh_full_name": "经验教训",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LOC",
+    "full_name": "Local Currency",
+    "zh_full_name": "本地 Currency",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LQR",
+    "full_name": "Load Quality Report",
+    "zh_full_name": "Load 质量 报告",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LSC",
+    "full_name": "Local Service Centre",
+    "zh_full_name": "本地服务中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LSP",
+    "full_name": "Local Store Pages",
+    "zh_full_name": "本地 门店 Pages",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LTI",
+    "full_name": "Lead Time Indicator",
+    "zh_full_name": "交付周期指标",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LTL",
+    "full_name": "Less-than Truckload",
+    "zh_full_name": "零担运输",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LwC",
+    "full_name": "Living with children",
+    "zh_full_name": "Living带children",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LWO",
+    "full_name": "Lead Work Organise",
+    "zh_full_name": "前置工作组织",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MBCI",
+    "full_name": "Major Business Critical Incident",
+    "zh_full_name": "Major 业务 Critical Incident",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MCDC",
+    "full_name": "Market Customer Distribution Center",
+    "zh_full_name": "市场客户配送中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MCET",
+    "full_name": "Multichannel Expert Team",
+    "zh_full_name": "多渠道专家团队",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MCIP",
+    "full_name": "Multichannel Implementation Project",
+    "zh_full_name": "Multichannel Implementation 项目",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MCTP",
+    "full_name": "Multichannel Transformation Program",
+    "zh_full_name": "Multichannel TranSalesForceo退货授权tion Program",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MDB",
+    "full_name": "Marketing Database",
+    "zh_full_name": "营销数据库",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MDQ",
+    "full_name": "Minimum delivery quantity",
+    "zh_full_name": "最小配送数量",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MEDS",
+    "full_name": "Market End Date Sales",
+    "zh_full_name": "市场停售日期",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MFC",
+    "full_name": "Most Functional Combinations",
+    "zh_full_name": "最优功能组合",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MFLU",
+    "full_name": "Multifunctional Logistic Unit",
+    "zh_full_name": "Multifunctional Logistic 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MFLU",
+    "full_name": "Multifunctional Logistic Unit",
+    "zh_full_name": "Multifunctional Logistic 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MIPL",
+    "full_name": "Message In Product Listing",
+    "zh_full_name": "Message In 产品 Listing",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MOM",
+    "full_name": "Minutes of Meeting",
+    "zh_full_name": "会议纪要",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MPA",
+    "full_name": "Main Promotion Area",
+    "zh_full_name": "主促销区",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MPD",
+    "full_name": "Market Penetration Development",
+    "zh_full_name": "市场渗透开发",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MPP",
+    "full_name": "Market Penetration Plan",
+    "zh_full_name": "市场渗透计划",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MRC",
+    "full_name": "Multiple Retail Country",
+    "zh_full_name": "多零售国家",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MRP",
+    "full_name": "Maximum Retail (Sales) Price",
+    "zh_full_name": "Maximum Retail (销售) 价格",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MRR",
+    "full_name": "Merchandise Return & Recovery",
+    "zh_full_name": "Merchandise Return 和 R快速结账very",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MSFR",
+    "full_name": "Market Sales and Fulfilment Report",
+    "zh_full_name": "市场销售与履约报告",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MSSD",
+    "full_name": "Market Sales Start Date",
+    "zh_full_name": "市场销售开始日期",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MVP",
+    "full_name": "Minimal Viable Product",
+    "zh_full_name": "Minimal Viable 产品",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MW",
+    "full_name": "Mobile Web",
+    "zh_full_name": "移动Web",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NDM",
+    "full_name": "New Distribution Mode",
+    "zh_full_name": "New 配送 Mode",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NDR",
+    "full_name": "Non-Delivery Report",
+    "zh_full_name": "Non-配送 报告",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NFR",
+    "full_name": "Non-functional requirement",
+    "zh_full_name": "非功能需求",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NIR",
+    "full_name": "Non IKEA Retailers",
+    "zh_full_name": "非IKEA零售商",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NLP",
+    "full_name": "New Lower Price",
+    "zh_full_name": "New Lower 价格",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NPS",
+    "full_name": "Net Promoter Score",
+    "zh_full_name": "净推荐值",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NRD",
+    "full_name": "Non Release Dependent",
+    "zh_full_name": "Non 发布 Dependent",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NVAC",
+    "full_name": "Non Value-added contacts",
+    "zh_full_name": "Non 价值-added 员工餐厅ntacts",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OCP",
+    "full_name": "Order and Collection Point (PUOP)",
+    "zh_full_name": "下单与取货点 (PUOP)",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OCR",
+    "full_name": "OCcupancy Rate",
+    "zh_full_name": "占用率",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OEDT",
+    "full_name": "One Environment & Deployment Team",
+    "zh_full_name": "One 环境 和 Deployment Team",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OKRs",
+    "full_name": "Objectives & Key Results",
+    "zh_full_name": "Objectives 和 Key Results",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OL",
+    "full_name": "Order Line",
+    "zh_full_name": "订单行",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OM",
+    "full_name": "Output Management",
+    "zh_full_name": "Output 管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OM",
+    "full_name": "Order Management",
+    "zh_full_name": "订单管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OMD",
+    "full_name": "Omnichannel Market Development",
+    "zh_full_name": "全渠道市场开发",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OMP",
+    "full_name": "Omni Meeting Points",
+    "zh_full_name": "Omni 会面 Points",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OMS",
+    "full_name": "Order Management system",
+    "zh_full_name": "订单管理系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OOA",
+    "full_name": "Out Of Adherence",
+    "zh_full_name": "偏离标准",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OOS",
+    "full_name": "Out Of Stock",
+    "zh_full_name": "Out Of 库存",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OPT",
+    "full_name": "Optional",
+    "zh_full_name": "可选",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ORM",
+    "full_name": "Operational Range Management",
+    "zh_full_name": "运营范围管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ORT",
+    "full_name": "Operational Readiness Test",
+    "zh_full_name": "运营就绪测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OSA",
+    "full_name": "On Shelf Availability",
+    "zh_full_name": "货架可得性",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OTW",
+    "full_name": "Open The Wallet",
+    "zh_full_name": "Open Wallet",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OYL",
+    "full_name": "Organize your living",
+    "zh_full_name": "整理你的生活",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PA",
+    "full_name": "Product Area",
+    "zh_full_name": "产品 Area",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PAOM",
+    "full_name": "People Administration & Org Management",
+    "zh_full_name": "People Administration 和 Org 管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PAOP",
+    "full_name": "Plan and Order Point",
+    "zh_full_name": "Plan和O零售方向er 点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PbD",
+    "full_name": "Privacy by Design",
+    "zh_full_name": "Privacy按设计",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PBI",
+    "full_name": "Problem Investigation",
+    "zh_full_name": "问题调查",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "P&C",
+    "full_name": "People and Culture",
+    "zh_full_name": "People和Culture",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PCD",
+    "full_name": "Product Change Date",
+    "zh_full_name": "产品变更日期",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PCD",
+    "full_name": "Product change date",
+    "zh_full_name": "产品变更日期",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PCM",
+    "full_name": "Product Change Management",
+    "zh_full_name": "产品变更管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PCMP",
+    "full_name": "Physical Customer Meeting Points",
+    "zh_full_name": "Physical 客户会面点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PCO",
+    "full_name": "Product Change Occasion",
+    "zh_full_name": "产品 变更 Occasion",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PCU",
+    "full_name": "ParCel Unit",
+    "zh_full_name": "ParCel 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PED",
+    "full_name": "Pin Entry Device",
+    "zh_full_name": "密码输入设备",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PEDS",
+    "full_name": "PIA End Date Sale",
+    "zh_full_name": "PIA 结束 Date Sale",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PEM",
+    "full_name": "Product Engineering Manager",
+    "zh_full_name": "产品 Engineering Manager",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PIM",
+    "full_name": "Project Implementation Manager",
+    "zh_full_name": "项目 Implementation Manager",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PIP",
+    "full_name": "Product information page",
+    "zh_full_name": "商品详情页",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PIV",
+    "full_name": "Pre-Installation Visit",
+    "zh_full_name": "预安装拜访",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PLC",
+    "full_name": "Project Life Cycle",
+    "zh_full_name": "项目 Life Cycle",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PLP",
+    "full_name": "Product Listing Pages",
+    "zh_full_name": "商品列表页",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PMA",
+    "full_name": "Primary Market Area",
+    "zh_full_name": "Primary 市场区域",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PMP",
+    "full_name": "Physical Meeting Point",
+    "zh_full_name": "Physical 会面 点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PNO",
+    "full_name": "Payment No Order",
+    "zh_full_name": "Payment No O零售方向er",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PO",
+    "full_name": "Project Office",
+    "zh_full_name": "项目办公室",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "POD",
+    "full_name": "Project Order Documentation",
+    "zh_full_name": "项目订单文档",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "POP",
+    "full_name": "Proof of Purchase",
+    "zh_full_name": "购买凭证",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "POS",
+    "full_name": "Point of Sale",
+    "zh_full_name": "销售点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "POV",
+    "full_name": "Point of View",
+    "zh_full_name": "观点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PPE",
+    "full_name": "Pre-production environment",
+    "zh_full_name": "预生产环境",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PPE TS",
+    "full_name": "Pre Production TeamSite",
+    "zh_full_name": "预生产TeamSite",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PPI",
+    "full_name": "Purchasing Price Index",
+    "zh_full_name": "Purchasing 价格 指数",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PPOT",
+    "full_name": "People Operation Transformation",
+    "zh_full_name": "人事运营转型",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PPRs",
+    "full_name": "Policies, Principles and Rules",
+    "zh_full_name": "Policies, Principles和Rules",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PPSI",
+    "full_name": "Plate Preparation Serving Instructions",
+    "zh_full_name": "餐盘准备与上菜说明",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PR",
+    "full_name": "Problem Report",
+    "zh_full_name": "问题报告",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PRA",
+    "full_name": "Product Range Area",
+    "zh_full_name": "产品范围区域",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PRF",
+    "full_name": "Producer Recycling Fund",
+    "zh_full_name": "生产者回收基金",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PRI",
+    "full_name": "Product Recovery Index",
+    "zh_full_name": "产品 R快速结账very 指数",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PRIPS",
+    "full_name": "Provide IKEA People with Solutions",
+    "zh_full_name": "Provide IKEA People带Solutions",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PRQ",
+    "full_name": "Pending Return Queue",
+    "zh_full_name": "Pending Return Queue",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PSSD",
+    "full_name": "PIA Sale Start Date",
+    "zh_full_name": "PIA Sale Start Date",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PTAG",
+    "full_name": "Printable Tag (for products)",
+    "zh_full_name": "可打印标签（用于商品）",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PTE",
+    "full_name": "Project Test Environment",
+    "zh_full_name": "项目测试环境",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PU",
+    "full_name": "Parcel Unit",
+    "zh_full_name": "Parcel 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PuOP",
+    "full_name": "Pick up & Order Point",
+    "zh_full_name": "Pick up 和 O零售方向er 点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PUP",
+    "full_name": "Pick Up Point",
+    "zh_full_name": "自提点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PWI",
+    "full_name": "Positioning With Impact",
+    "zh_full_name": "销售点标识itioning With 影响",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "QDev",
+    "full_name": "Quality Deviation",
+    "zh_full_name": "质量 Deviation",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RC",
+    "full_name": "Range Classification",
+    "zh_full_name": "范围 分类",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RCDC",
+    "full_name": "Regional Customer Distribution Center (CDC)",
+    "zh_full_name": "Regional 客户配送中心 (CDC)",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RCMP",
+    "full_name": "Remote Customer Meeting Point",
+    "zh_full_name": "Remote 客户会面点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RD",
+    "full_name": "Retail direction",
+    "zh_full_name": "Retail direction",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RDO",
+    "full_name": "Rota'd Day Off",
+    "zh_full_name": "轮休日",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RDT",
+    "full_name": "Radio Data Terminals",
+    "zh_full_name": "Radio 数据 Terminals",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ReD",
+    "full_name": "Retail Decision",
+    "zh_full_name": "Retail 决策",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "REX",
+    "full_name": "Range Experience",
+    "zh_full_name": "范围 体验",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RFC",
+    "full_name": "Reason For Contact",
+    "zh_full_name": "Reason For 员工餐厅ntact",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RIIG",
+    "full_name": "Retailers Inside IKEA Group",
+    "zh_full_name": "IKEA集团内零售商",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RMA",
+    "full_name": "Return Merchandise Authorisation",
+    "zh_full_name": "Return Merchandise Authorisation",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RMP",
+    "full_name": "Retail Mix Price",
+    "zh_full_name": "零售组合价格",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ROI",
+    "full_name": "Retail Order Information",
+    "zh_full_name": "Retail O零售方向er Info退货授权tion",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ROIG",
+    "full_name": "Retailers outside the IKEA Group",
+    "zh_full_name": "IKEA集团外零售商",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "R&R",
+    "full_name": "Ratings and Reviews",
+    "zh_full_name": "Ratings和Reviews",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "R&S",
+    "full_name": "Range and Supply",
+    "zh_full_name": "范围和供应",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RSI",
+    "full_name": "Retail Supply Integration",
+    "zh_full_name": "Retail 供应 集成",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RSL",
+    "full_name": "Retail Sales Leader",
+    "zh_full_name": "零售销售负责人",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RSP",
+    "full_name": "Recommended Sales Price",
+    "zh_full_name": "建议零售价",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RSSQ",
+    "full_name": "Recommended Sales Space Quantity",
+    "zh_full_name": "推荐销售空间数量",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RTBF",
+    "full_name": "Right To Be Forgotten",
+    "zh_full_name": "Right To Be Forgotten",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RTE",
+    "full_name": "Release Train Engineer",
+    "zh_full_name": "发布 Train Engineer",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RTO",
+    "full_name": "Rest To Order",
+    "zh_full_name": "Rest To O零售方向er",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RTR",
+    "full_name": "Rest To Receive",
+    "zh_full_name": "Rest To Receive",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RU",
+    "full_name": "Retail Unit",
+    "zh_full_name": "零售单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RU",
+    "full_name": "Release Update",
+    "zh_full_name": "发布 Update",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "S3",
+    "full_name": "Sales | Supply | Support",
+    "zh_full_name": "销售 | 供应 | 支持",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SAC",
+    "full_name": "Service Action Case",
+    "zh_full_name": "服务行动案例",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SAFE",
+    "full_name": "Standards to Secure and Facilite Trade",
+    "zh_full_name": "Standa零售方向s到Secure和Facilite Trade",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SAMS",
+    "full_name": "Service Action Management system",
+    "zh_full_name": "服务行动管理系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SAREC",
+    "full_name": "Sales Reconciliation",
+    "zh_full_name": "销售对账",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SBF",
+    "full_name": "Service Business Fulfilment",
+    "zh_full_name": "服务业务履约",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SBS",
+    "full_name": "Service Business Settlement",
+    "zh_full_name": "服务业务结算",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SC",
+    "full_name": "Shopping Center",
+    "zh_full_name": "Shopping 中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SDC",
+    "full_name": "Store Development Council",
+    "zh_full_name": "门店 开发 员工餐厅uncil",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SDM",
+    "full_name": "Sales Discount Managemen",
+    "zh_full_name": "销售 Dis员工餐厅unt Managemen",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SDS",
+    "full_name": "Store Demand System",
+    "zh_full_name": "门店需求系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SEAS",
+    "full_name": "Seasonal (range classification)",
+    "zh_full_name": "季节性onal (range classification)",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SF",
+    "full_name": "SalesForce",
+    "zh_full_name": "SaleSalesForceorce",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SFM",
+    "full_name": "Swedish Food Market",
+    "zh_full_name": "Swedish Food 市场",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SFO",
+    "full_name": "Service Fulfillment Operations",
+    "zh_full_name": "服务 履约 Operations",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SG",
+    "full_name": "Steering Group",
+    "zh_full_name": "管理层 Group",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SGF",
+    "full_name": "Store Goods Flow",
+    "zh_full_name": "门店商品流",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SGR",
+    "full_name": "Sales Groups",
+    "zh_full_name": "销售组",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SI",
+    "full_name": "Sales Information",
+    "zh_full_name": "销售 Info退货授权tion",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SISAN",
+    "full_name": "Store In Shape As New",
+    "zh_full_name": "门店焕新",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SKU",
+    "full_name": "Stock Keeping Unit",
+    "zh_full_name": "库存单位",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SL",
+    "full_name": "Service Level",
+    "zh_full_name": "服务水平",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SLA",
+    "full_name": "Service Level Agreement",
+    "zh_full_name": "服务水平协议",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SLF",
+    "full_name": "Service Level Fulfilment",
+    "zh_full_name": "服务水平履约",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SME",
+    "full_name": "Subject Matter Expert",
+    "zh_full_name": "Subject Matter Expert",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SO",
+    "full_name": "Service Office",
+    "zh_full_name": "服务 Office",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SOIA",
+    "full_name": "Sales Order Integration Adaptor",
+    "zh_full_name": "销售订单集成适配器",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SOIM",
+    "full_name": "Sales Order Interaction Management",
+    "zh_full_name": "销售订单交互管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SOM",
+    "full_name": "Sales Order Management",
+    "zh_full_name": "销售订单管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SORT",
+    "full_name": "Sales Order Reporting Tool (SORT) is the PowerBi reporting solution that replaced COGNOS for iSell Reporting.SORT Start Page - Power BI",
+    "zh_full_name": "销售订单报告工具 (SORT) is PowerBi reporting solution that replaced 员工餐厅GNOS用于iSell Reporting.SORT Start Page - Power BI",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SOW",
+    "full_name": "Statement of Work",
+    "zh_full_name": "工作说明书",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SP",
+    "full_name": "Store Pages",
+    "zh_full_name": "门店 Pages",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SPA",
+    "full_name": "Sales Price Adjustment",
+    "zh_full_name": "销售价格调整",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SPE",
+    "full_name": "Sales Price Execution",
+    "zh_full_name": "销售价格执行",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SPL",
+    "full_name": "Service Proxy Layer",
+    "zh_full_name": "服务 Proxy Layer",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SPL",
+    "full_name": "Sales Performance Leader",
+    "zh_full_name": "销售 Perfo退货授权nce 负责人",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SPOC",
+    "full_name": "Single point of contact",
+    "zh_full_name": "单一联络点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SPR",
+    "full_name": "Sales product",
+    "zh_full_name": "销售商品",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SQS",
+    "full_name": "Service Quality Summary",
+    "zh_full_name": "服务质量摘要",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SRM",
+    "full_name": "Service Request Management",
+    "zh_full_name": "服务请求管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SSA",
+    "full_name": "Sales & Supply Agreement (franchise)",
+    "zh_full_name": "销售与供应协议 (franchise)",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SSC",
+    "full_name": "Shared Service Center",
+    "zh_full_name": "共享服务中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SSC",
+    "full_name": "Self Service Cabinet",
+    "zh_full_name": "Self 服务 Cabinet",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SSCO",
+    "full_name": "Self serve checkout",
+    "zh_full_name": "Self serve checkout",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SSD",
+    "full_name": "Sales Start Date",
+    "zh_full_name": "销售开始日期",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SSL",
+    "full_name": "Small space living",
+    "zh_full_name": "Small space living",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SSP",
+    "full_name": "Sales Start Package",
+    "zh_full_name": "销售 Start Package",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SSQ",
+    "full_name": "Sales space quantity",
+    "zh_full_name": "销售空间数量",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "STQ",
+    "full_name": "Service Transition Quality",
+    "zh_full_name": "服务过渡质量",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SU",
+    "full_name": "Selling Unit",
+    "zh_full_name": "Selling 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TBR",
+    "full_name": "Tertial Business Review",
+    "zh_full_name": "四个月业务回顾",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TDM",
+    "full_name": "Test Data Management",
+    "zh_full_name": "测试 数据 管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TDW",
+    "full_name": "Test Delivery Walkthrough",
+    "zh_full_name": "测试 配送 Walkthrough",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TIC Code",
+    "full_name": "Tax Item Category Code",
+    "zh_full_name": "Tax Item 类别 员工餐厅de",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TL",
+    "full_name": "Tax Location",
+    "zh_full_name": "Tax Location",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TPDD",
+    "full_name": "Tech - Product - Design - Data",
+    "zh_full_name": "Tech - 产品 - 设计 - 数据",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TRO",
+    "full_name": "Time Restricted Offer",
+    "zh_full_name": "Time Restricted Offer",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TSP",
+    "full_name": "Transport Service Provider",
+    "zh_full_name": "运输服务提供商",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "UAT",
+    "full_name": "User Acceptance Test",
+    "zh_full_name": "用户验收测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "UPI",
+    "full_name": "Unified Payment Interface",
+    "zh_full_name": "Unified Payment Interface",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "USP",
+    "full_name": "Unique Selling Proposition",
+    "zh_full_name": "Unique Selling Pro销售点标识ition",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "UTG",
+    "full_name": "utgång/outgoing",
+    "zh_full_name": "出清/清仓ång/o出清/清仓oing",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "VAPS",
+    "full_name": "Value Added Participation Share",
+    "zh_full_name": "价值 Added Participation Share",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "VASS",
+    "full_name": "Vertical Automated Storage Solution",
+    "zh_full_name": "Vertical Automated Storage 解决方案",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "VCG",
+    "full_name": "Value Creation Goal",
+    "zh_full_name": "价值创造目标",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "VMR",
+    "full_name": "Vendor Managed Replenishment",
+    "zh_full_name": "供应商管理补货",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "VSE",
+    "full_name": "Value Stream Engineer",
+    "zh_full_name": "价值流工程师",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WC",
+    "full_name": "Webchat",
+    "zh_full_name": "网络聊天",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WED",
+    "full_name": "Web, E-Commerce and Digital",
+    "zh_full_name": "Web, 电子商务和Digital",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WHS",
+    "full_name": "Warehouse Search",
+    "zh_full_name": "仓库 展厅入口区rch",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WIP",
+    "full_name": "Work In Progress",
+    "zh_full_name": "工作 In Progress",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WIS",
+    "full_name": "Week In Stock",
+    "zh_full_name": "库存周",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WK",
+    "full_name": "Week",
+    "zh_full_name": "周",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WoW",
+    "full_name": "Ways of Working",
+    "zh_full_name": "工作方式",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WSJF",
+    "full_name": "Weighted Shortest Job First",
+    "zh_full_name": "加权最短作业优先",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "XDK",
+    "full_name": "eXperience Development Kit is a platform and framework for coworker web applications.",
+    "zh_full_name": "体验开发工具包 is platform和framework用于员工餐厅worker web applications.",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CCCC",
+    "full_name": "Common Commercial & Communication Calendar",
+    "zh_full_name": "员工餐厅mmon 员工餐厅mmercial 和 员工餐厅mmunication Calendar",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "KM",
+    "full_name": "Key Movement",
+    "zh_full_name": "Key Movement",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MPM",
+    "full_name": "Meeting Place Manager",
+    "zh_full_name": "会面 Place Manager",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CX",
+    "full_name": "Customer Experience",
+    "zh_full_name": "客户体验",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CE",
+    "full_name": "Community Engagement",
+    "zh_full_name": "员工餐厅mmunity Engagement",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IWD",
+    "full_name": "Internal Women's Day",
+    "zh_full_name": "国际妇女节",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IDAHOBIT",
+    "full_name": "International Day Against Homophobia, Biphobia, Interphobia, and Transphobia.",
+    "zh_full_name": "International Day Against Homophobia, Biphobia, Interphobia,和Transphobia.",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IDOP",
+    "full_name": "International Day Of Play",
+    "zh_full_name": "国际游戏日",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SGF",
+    "full_name": "Store Goods Flow,",
+    "zh_full_name": "门店商品流,",
+    "description": "the mobile device we carry that allows us to check locations, space caps etc",
+    "zh_description": "mobile device we carry that allows us到check locations, space caps etc"
+  },
+  {
+    "abbreviation": "SLM",
+    "full_name": "Sales Location Management.",
+    "zh_full_name": "销售位置管理.",
+    "description": "Also how you can check next in delivery date for products, space caps, locations etc.",
+    "zh_description": "Also how you can check next in delivery date用于products, space caps, locations etc."
+  },
+  {
+    "abbreviation": "MHS",
+    "full_name": "main menu before you access the online applications like SLM.",
+    "zh_full_name": "main menu before you access online applications like SLM.",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PTAG",
+    "full_name": "Price Tag",
+    "zh_full_name": "价格标签",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BOH",
+    "full_name": "Base on Hand Error",
+    "zh_full_name": "基础现有库存 Error",
+    "description": "when the physical stock numbers don’t match up with the system numbers.",
+    "zh_description": "when physical stock numbers don’t match up带 system numbers."
+  },
+  {
+    "abbreviation": "BTI",
+    "full_name": "Breath Taking Item",
+    "zh_full_name": "爆款商品",
+    "description": "our lowest priced item in a group",
+    "zh_description": "our lowest priced item in group"
+  },
+  {
+    "abbreviation": "HFB",
+    "full_name": "Home Furnishing Business",
+    "zh_full_name": "家居事业",
+    "description": "the different departments (etc: lighting, home organization, kitchens, bathshop",
+    "zh_description": "different departments (etc: lighting, home organization, kitchens, bathshop"
+  },
+  {
+    "abbreviation": "PA",
+    "full_name": "Product area.",
+    "zh_full_name": "产品 area.",
+    "description": "How products are grouped in the department, usually by function.",
+    "zh_description": "How products are grouped in department, usually按function."
+  },
+  {
+    "abbreviation": "EDS",
+    "full_name": "End Date of Sale.",
+    "zh_full_name": "停售日期.",
+    "description": "The date given to discontinued products, after which we check to see if we can 440 them.",
+    "zh_description": "date given到停售 products, after which we check到see if we can 440 them."
+  },
+  {
+    "abbreviation": "ASSQ",
+    "full_name": "the assigned sales space quantity.",
+    "zh_full_name": "分配销售空间数量.",
+    "description": "The amount of space we allocate to a product. Measured in either multipacks or pallets.",
+    "zh_description": "amount的space we allocate到 product. Measured in either multipacks or pallets."
+  },
+  {
+    "abbreviation": "RTS",
+    "full_name": "Ready to sell",
+    "zh_full_name": "准备销售",
+    "description": "products that come in multipacks that are ready to sell without needing to be opened by co-workers or logs.",
+    "zh_description": "products that 员工餐厅me in multipacks that are 准备销售 without needing到be opened按员工餐厅-workers or 物流团队."
+  },
+  {
+    "abbreviation": "OTC",
+    "full_name": "Cashline",
+    "zh_full_name": "现金线",
+    "description": "where the registers are",
+    "zh_description": "where registers are"
+  },
+  {
+    "abbreviation": "ECO",
+    "full_name": "Express Checkout",
+    "zh_full_name": "快速结账",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "Open the Wallet/ MEA",
+    "full_name": "Markethall Entrance Area",
+    "zh_full_name": "市场入口区",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "POS",
+    "full_name": "Point of Sale",
+    "zh_full_name": "销售点",
+    "description": "the cardboard we hang next to streamers to communicate sales or new lower price items.",
+    "zh_description": "ca零售方向boa零售方向 we hang next到横幅条s到员工餐厅mmunicate sales or new lower price items."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Intranet",
+    "zh_full_name": "内联网",
+    "description": "the Ingka co-worker portal (Inside IKEA).",
+    "zh_description": "Ingka 员工餐厅-worker portal (Inside IKEA)."
+  },
+  {
+    "abbreviation": "Goods Dom",
+    "full_name": "Goods Dominance",
+    "zh_full_name": "货品主导展示",
+    "description": "the products displayed on the higher shelves around the departments",
+    "zh_description": "products displayed on higher shelves around departments"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "PTAG Room",
+    "zh_full_name": "可打印标签（用于商品） Room",
+    "description": "Room in the corner of the main toilets where extra PTAG and Rack Label paper are stored.",
+    "zh_description": "Room in 员工餐厅rner的 main toilets where extra 可打印标签（用于商品）和Rack Label paper are stored."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Discon",
+    "zh_full_name": "停售品",
+    "description": "Items that have been discontinued by IKEA. We will no longer be producing these items.",
+    "zh_description": "Items that have been 停售按IKEA. We will no longer be producing these items."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "440",
+    "zh_full_name": "440",
+    "description": "The process of writing off discontinued products. A form needs to be collected from Triple S.",
+    "zh_description": "process的writing off 停售 products. form needs到be 员工餐厅llected从Triple S."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Triple S (SSS)",
+    "zh_full_name": "销售与供应支持",
+    "description": "Sales & Supply Support. The team responsible for managing sales orders and missing stock.",
+    "zh_description": "销售 和 供应 支持. team responsible用于managing sales o零售方向ers和missing stock."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Steering",
+    "zh_full_name": "管理层",
+    "description": "the team of managers who are responsible for leading the store. E.g. Sales Manager, Store Manager, HR",
+    "zh_description": "team的managers who are responsible用于leading store. E.g. 销售 Manager, 门店 Manager, HR"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Invent",
+    "zh_full_name": "盘点调查团队",
+    "description": "The team that investigates BOH’s/ missing stock.",
+    "zh_description": "team that investigates BOH’s/ missing stock."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "390",
+    "zh_full_name": "390报损",
+    "description": "The process of writing off products that are damaged.",
+    "zh_description": "process的writing off products that are damaged."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "310",
+    "zh_full_name": "310陈列品报损",
+    "description": "The process of writing off display products.",
+    "zh_description": "process的writing off display products."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Add ons",
+    "zh_full_name": "附加销售",
+    "description": "Products that go together, and are merchandised together- E.g. Globes with lamps, powerboards with electrical products.",
+    "zh_description": "Products that go together,和are merchandised together- E.g. Globes带lamps, powerboa零售方向s带electrical products."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Racking Room",
+    "zh_full_name": "货架库房",
+    "description": "The room in the back of the P1 carpark with spare racking supplies.",
+    "zh_description": "room in back的 P1 car暂存区带spare racking supplies."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Warehouse",
+    "zh_full_name": "仓库",
+    "description": "the self-serve warehouse that stores all of the flatpack products.",
+    "zh_description": "self-serve warehouse that stores all的 flatpack products."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Activity area’s",
+    "zh_full_name": "活动区域’s",
+    "description": "the open space between the aisles in the middle of the warehouse where we merchandise top selling products.",
+    "zh_description": "open space between aisles in middle的 warehouse where we merchandise top selling products."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Recovery/ AS IS",
+    "zh_full_name": "回收/现状售卖",
+    "description": "the team responsible for selling slightly damaged/ open products and customer returns. They also repackage open products for sales. AS IS is the department where customers can shop these products.",
+    "zh_description": "team responsible用于selling sligh税务地点y damaged/ open products和customer returns. They also repackage open products用于sales. AS IS is department where customers can shop these products."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Loose hands room",
+    "zh_full_name": "遗留商品暂存室",
+    "description": "the room where products that customers leave in other departments are taken. We must check if the trolley for our department needs to be taken when we start our shift and after breaks.",
+    "zh_description": "room where products that customers leave in other departments are taken. We must check if 限时优惠lley用于our department needs到be taken when we start our shift和after breaks."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "The Jack",
+    "zh_full_name": "Jack",
+    "description": "the pallet jack. Used for moving pallets around the store.",
+    "zh_description": "pallet jack. Used用于moving pallets around store."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Co",
+    "zh_full_name": "员工餐厅",
+    "description": "Worker (food)- The Co-Worker restaurant where we take our breaks.",
+    "zh_description": "Worker (food)- 员工餐厅-Worker restaurant where we take our breaks."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "CommIn",
+    "zh_full_name": "传播与室内设计",
+    "description": "The Communication and Interior Design team who create sales vitality areas and room sets.",
+    "zh_description": "员工餐厅mmunication和Interior 设计 team who create sales vitality areas和样板间s."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "VM",
+    "zh_full_name": "视觉陈列",
+    "description": "Visual merchandiser. The team that does department displays and coordination areas.",
+    "zh_description": "Visual merchandiser. team that does department displays和员工餐厅o零售方向ination areas."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Room Set",
+    "zh_full_name": "样板间",
+    "description": "An area in the showroom that is set up like a functioning room in a house.",
+    "zh_description": "area in showroom that is set up like functioning room in house."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "First 4",
+    "zh_full_name": "前四个样板间",
+    "description": "the first 4 room sets you see when you enter the showroom from the main entrance.",
+    "zh_description": "前四个样板间 样板间s you see when you enter showroom从 main entrance."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "HR/ People and Culture",
+    "zh_full_name": "HR/ People和Culture",
+    "description": "IKEA's human resources team. Consisting of Paula, Aaron and Roola. They are responsible for hiring new co-workers, uniforms, etc",
+    "zh_description": "IKEA's human resources team. 员工餐厅nsisting的Paula, Aaron和Roola. They are responsible用于hiring new 员工餐厅-workers, uniforms, etc"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Logs",
+    "zh_full_name": "物流团队",
+    "description": "the logistics team. The team who replenish sales stock and work with the prenote.",
+    "zh_description": "logistics team. team who replenish sales stock和work带 prenote."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Pickers",
+    "zh_full_name": "拣货团队",
+    "description": "the team who ‘picks’ click and collect orders for customers.",
+    "zh_description": "team who ‘picks’ click和员工餐厅llect o零售方向ers用于customers."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Full",
+    "zh_full_name": "全服务",
+    "description": "serve – full-serve items have a contact staff yellow tag. Usually large items that customers can’t just take from the warehouse themselves. Needs a full-serve order to be printed by the help desk in the self-serve warehouse.",
+    "zh_description": "serve – 全服务-serve items have 员工餐厅ntact staff yellow tag. Usually large items that customers can’t just take从 warehouse themselves. Needs 全服务-serve o零售方向er到be printed按 help desk in self-serve warehouse."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Handover",
+    "zh_full_name": "交接",
+    "description": "happens in the morning, where sales co-workers assist logs with fitting in the stock that has come from buffer or on a truck.",
+    "zh_description": "happens in morning, where sales 员工餐厅-workers assist 物流团队带fitting in stock that has 员工餐厅me从缓冲库存 or on truck."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Buffer",
+    "zh_full_name": "缓冲库存",
+    "description": "the stock ‘in the air’- kept in pallets high up in the warehouse and brought down to replenish sales stock.",
+    "zh_description": "stock ‘in air’- kept in pallets high up in warehouse和brought down到replenish sales stock."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Running Cardboard/ Cardboard run",
+    "zh_full_name": "运纸板/纸板回收",
+    "description": "taking cardboard out in a blue bin at the end of the night and putting it in the compactor.",
+    "zh_description": "taking ca零售方向boa零售方向 out in blue bin at end的 night和putting it in 纸板压缩机."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Customer (food)",
+    "zh_full_name": "客户 (food)",
+    "description": "the customer restaurant. Where our morning huddle is usually held.",
+    "zh_description": "customer restaurant. Where our 晨会 is usually held."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Morning huddle",
+    "zh_full_name": "晨会",
+    "description": "the informal meeting that happens before the store opens each morning where daily messages are read out.",
+    "zh_description": "info退货授权l meeting that happens before store opens each morning where daily messages are read out."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Horizontal & Vertical Merchandising",
+    "zh_full_name": "Horizontal 和 Vertical Merchandising",
+    "description": "How we set up the stock on the racking.",
+    "zh_description": "How we set up stock on racking."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Compactor",
+    "zh_full_name": "纸板压缩机",
+    "description": "the cardboard compactor.",
+    "zh_description": "ca零售方向boa零售方向 纸板压缩机."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Bungie’s",
+    "zh_full_name": "弹力绳",
+    "description": "the wire we stretch across the grid to hang streamers from.",
+    "zh_description": "wire we stretch across grid到hang 横幅条s from."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Sales duty manager",
+    "zh_full_name": "销售 值班经理",
+    "description": "the manager responsible for looking after the sales department each day.",
+    "zh_description": "manager responsible用于looking after sales department each day."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Duty manager",
+    "zh_full_name": "值班经理",
+    "description": "the point of contact for the whole store each day, only to be contacted if sales duty manager isn’t available.",
+    "zh_description": "联络点用于 whole store each day, only到be 员工餐厅ntacted if sales 值班经理 isn’t available."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "The Grid",
+    "zh_full_name": "Grid",
+    "description": "the grid system on the roof that helps us locate products in the store.",
+    "zh_description": "grid system on roof that helps us locate products in store."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Flex Quantity",
+    "zh_full_name": "弹性数量",
+    "description": "the amount of stock we can take over our ASSQ- this figure is generated by the system, not co-workers.",
+    "zh_description": "amount的stock we can take over our ASSQ- this figure is generated按 system, not 员工餐厅-workers."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Streamer",
+    "zh_full_name": "横幅条",
+    "description": "the piece of paper we hang to communicate new lower prices and sale items.",
+    "zh_description": "piece的paper we hang到员工餐厅mmunicate new lower prices和sale items."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Banner",
+    "zh_full_name": "横幅",
+    "description": "the largest paper communication we use in the department to draw attention to top selling items and sale items.",
+    "zh_description": "largest paper 员工餐厅mmunication we use in department到draw attention到top selling items和sale items."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "A4",
+    "zh_full_name": "A4纸",
+    "description": "smaller pieces of paper that we hang to give information about products, or can be used in place of a streamer.",
+    "zh_description": "smaller pieces的paper that we hang到give info退货授权tion about products, or can be used in place的 横幅条."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "POS",
+    "zh_full_name": "销售点标识",
+    "description": "Stands for Point of Sale. The signs we hang next to streamers that draw in the customers attention, e.g. New signs, sale signs.",
+    "zh_description": "Stands用于销售点. signs we hang next到横幅条s that draw in customers attention, e.g. New signs, sale signs."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Story Sign",
+    "zh_full_name": "故事说明牌",
+    "description": "The paper that hangs next to some streamers that provides background on the product- e.g. hanging a sign that gives information about bamboo next to a bamboo lamp shade.",
+    "zh_description": "paper that hangs next到some 横幅条s that provides background on product- e.g. hanging sign that gives info退货授权tion about bamboo next到 bamboo lamp shade."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "The Dock",
+    "zh_full_name": "Dock",
+    "description": "where the compactor and blue bins are kept. This is the area where the stock from trucks first enters the store. Also where we can keep stock that we don’t want to send to buffer, but we also don’t want on the shop floor for a few days.",
+    "zh_description": "where 纸板压缩机和blue bins are kept. This is area where stock从trucks first enters store. Also where we can keep stock that we don’t want到send到缓冲库存, but we also don’t want on shop floor用于 few days."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Park",
+    "zh_full_name": "暂存区",
+    "description": "stock that has arrived in the store from a truck but hasn’t been sent to buffer or the shop floor.",
+    "zh_description": "stock that has arrived in store从 truck but hasn’t been sent到缓冲库存 or shop floor."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "Backflow",
+    "zh_full_name": "回流库存",
+    "description": "stock that can’t be sent to buffer because the quantity is too low. Also stock that comes in a mixed pallet in the morning. E.g. 3 multipacks or less, or a half pallet or less of stock.",
+    "zh_description": "stock that can’t be sent到缓冲库存 because quantity is too low. Also stock that 员工餐厅mes in mixed pallet in morning. E.g. 3 multipacks or less, or half pallet or less的stock."
+  },
+  {
+    "abbreviation": "SEA",
+    "full_name": "Showroom Entrance Area",
+    "zh_full_name": "展厅入口区",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "",
+    "full_name": "SR01",
+    "zh_full_name": "客厅",
+    "description": "Living Room",
+    "zh_description": "Living Room"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "SR02",
+    "zh_full_name": "储物",
+    "description": "Storage",
+    "zh_description": "Storage"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "SR03",
+    "zh_full_name": "工作区",
+    "description": "Workspaces",
+    "zh_description": "Workspaces"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "SR04",
+    "zh_full_name": "衣柜",
+    "description": "Wardrobes",
+    "zh_description": "Wa零售方向robes"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "SR07",
+    "zh_full_name": "厨房",
+    "description": "Kitchen",
+    "zh_description": "Kitchen"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "SR08",
+    "zh_full_name": "餐饮",
+    "description": "Dining",
+    "zh_description": "Dining"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "SR09",
+    "zh_full_name": "儿童区",
+    "description": "Children's",
+    "zh_description": "Children's"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "MH06",
+    "zh_full_name": "浴室",
+    "description": "Bathroom",
+    "zh_description": "Bathroom"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "MH10",
+    "zh_full_name": "照明",
+    "description": "Lighting",
+    "zh_description": "Lighting"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "MH11",
+    "zh_full_name": "纺织品",
+    "description": "Textiles",
+    "zh_description": "Textiles"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "MH12",
+    "zh_full_name": "床品纺织",
+    "description": "Bed textiles",
+    "zh_description": "Bed textiles"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "MH13",
+    "zh_full_name": "地毯",
+    "description": "Rugs",
+    "zh_description": "Rugs"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "MH14",
+    "zh_full_name": "烹饪",
+    "description": "Cooking",
+    "zh_description": "员工餐厅oking"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "MH15",
+    "zh_full_name": "餐饮",
+    "description": "Eating",
+    "zh_description": "Eating"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "MH16",
+    "zh_full_name": "家居装饰",
+    "description": "Home Decoration",
+    "zh_description": "居家 D快速结账ration"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "MH18",
+    "zh_full_name": "家居整理",
+    "description": "Home Organisation",
+    "zh_description": "居家 Organisation"
+  },
+  {
+    "abbreviation": "MEA",
+    "full_name": "Markethall Entrance Area",
+    "zh_full_name": "市场入口区",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MHOW",
+    "full_name": "Markethall Open the Wallet",
+    "zh_full_name": "Markethall Open Wallet",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OTCL",
+    "full_name": "Cashline",
+    "zh_full_name": "现金线",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ALM",
+    "full_name": "Application Lifecycle Management",
+    "zh_full_name": "Application Lifecycle 管理",
+    "description": "HP ALM Test Management software",
+    "zh_description": "HP ALM 测试 管理 software"
+  },
+  {
+    "abbreviation": "APAC",
+    "full_name": "Asia and Pacific",
+    "zh_full_name": "Asia和Pacific",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ART",
+    "full_name": "Agile Release Train",
+    "zh_full_name": "Agile 发布 Train",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ASR",
+    "full_name": "Administration Support Retail",
+    "zh_full_name": "Administration 支持 Retail",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ASTRO",
+    "full_name": "WMS used within IKEA's DTs and CDCs",
+    "zh_full_name": "WMS used within IKEA's DTs和CDCs",
+    "description": "Consafe Logistics Sweden: Pick, Pack, Dispatch",
+    "zh_description": "员工餐厅nsafe 物流 Sweden: Pick, Pack, Dispatch"
+  },
+  {
+    "abbreviation": "AT",
+    "full_name": "Acceptance Test",
+    "zh_full_name": "Acceptance 测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ATG",
+    "full_name": "Art TechCFUnology Group, owned by Oracle",
+    "zh_full_name": "Art TechCFUnology Group, owned按Oracle",
+    "description": "ATG's solutions provide merchandising, marketing, content personalization, automated recommendations, and live-help services",
+    "zh_description": "ATG's solutions provide merchandising, marketing, 员工餐厅ntent personalization, automated r快速结账mmendations,和live-help services"
+  },
+  {
+    "abbreviation": "Athena",
+    "full_name": "Master Data System",
+    "zh_full_name": "主数据 数据 系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ATM",
+    "full_name": "Acceptance Test Manager",
+    "zh_full_name": "Acceptance 测试 Manager",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "AU",
+    "full_name": "Australia",
+    "zh_full_name": "Australia",
+    "description": "Standard country code",
+    "zh_description": "Standa零售方向 员工餐厅untry 员工餐厅de"
+  },
+  {
+    "abbreviation": "AVT",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BAT",
+    "full_name": "Business Acceptance Test",
+    "zh_full_name": "业务验收测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BCC",
+    "full_name": "Business Control Center",
+    "zh_full_name": "业务 员工餐厅n限时优惠l 中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BCI",
+    "full_name": "Business Configuration Implementation",
+    "zh_full_name": "业务 员工餐厅nfiguration Implementation",
+    "description": "The team responsible for engaging with the country to train users, give onboarding information and drive the process for generating business data/parameters including the decision making",
+    "zh_description": "team responsible用于engaging带 员工餐厅untry到train users, give onboa零售方向ing info退货授权tion和drive process用于generating business data/parameters including decision making"
+  },
+  {
+    "abbreviation": "BE",
+    "full_name": "Belgium",
+    "zh_full_name": "Belgium",
+    "description": "Standard country code",
+    "zh_description": "Standa零售方向 员工餐厅untry 员工餐厅de"
+  },
+  {
+    "abbreviation": "BUA",
+    "full_name": "Business Unit Addresses",
+    "zh_full_name": "业务单元 Addresses",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CA",
+    "full_name": "Capability Area",
+    "zh_full_name": "能力 Area",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CAS (Endeca)",
+    "full_name": "Content Acquisition System",
+    "zh_full_name": "员工餐厅ntent Acquisition 系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CBD",
+    "full_name": "Corporate Base Data",
+    "zh_full_name": "企业基础数据",
+    "description": "Corporate information maintenance system",
+    "zh_description": "员工餐厅rporate info退货授权tion maintenance system"
+  },
+  {
+    "abbreviation": "CCB",
+    "full_name": "Change Control Board",
+    "zh_full_name": "变更控制委员会",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CCD",
+    "full_name": "Central Customer Distribution",
+    "zh_full_name": "Central 客户 配送",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CCT-M",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CDC",
+    "full_name": "Customer Distribution Centre",
+    "zh_full_name": "客户配送中心",
+    "description": "A ‘central’ logistics unit that for lead time, economical and/or availability reasons, is the first choice to execute picking, packing and dispatch activities, for orders, generated in the Store and by the Customer on line to be delivered to a Customer’s requested address or ‘Pick Up point’, with a defined geographical area. The range available is primarily furniture.",
+    "zh_description": "‘central’ logistics unit that用于lead time, 快速结账nomical and/or availability reasons, is first choice到execute picking, packing和dispatch activities,用于o零售方向ers, generated in 门店和by 客户 on line到be delivered到 客户’s requested address or ‘自提点’,带 defined geographical area. range available is primarily furniture."
+  },
+  {
+    "abbreviation": "CDN",
+    "full_name": "Content Delivery Network (Cache)",
+    "zh_full_name": "员工餐厅ntent 配送 网络 (Cache)",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CDOS",
+    "full_name": "Customer Distribution Operation Support",
+    "zh_full_name": "客户 配送 Operation 支持",
+    "description": "Department monitoring customer orders.",
+    "zh_description": "部门 monitoring customer o零售方向ers."
+  },
+  {
+    "abbreviation": "CDU",
+    "full_name": "Customer Deliver Unit",
+    "zh_full_name": "客户 Deliver 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "Centiro",
+    "full_name": "Centiro Solutions AB",
+    "zh_full_name": "Centiro Solutions AB",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CFB",
+    "full_name": "Customer Fulfilment Backbone",
+    "zh_full_name": "客户履约骨干",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CIAM",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CLM",
+    "full_name": "Collaborative Lifecycle Management",
+    "zh_full_name": "员工餐厅llaborative Lifecycle 管理",
+    "description": "A set of integrated tools that work together to deliver requirements management, quality management, change and configuration management.",
+    "zh_description": "set的integrated tools that work together到deliver requirements management, quality management, change和员工餐厅nfiguration management."
+  },
+  {
+    "abbreviation": "CNS",
+    "full_name": "Cargo Network Services",
+    "zh_full_name": "Cargo 网络 Services",
+    "description": "Legacy transportation solution",
+    "zh_description": "Legacy transportation solution"
+  },
+  {
+    "abbreviation": "Cognos",
+    "full_name": "IBM Reporting tool – SQL-DB",
+    "zh_full_name": "IBM Reporting tool – SQL-DB",
+    "description": "IBM Cognos 8 Controller is a financial consolidation software that supports the complete close, consolidate & report process",
+    "zh_description": "IBM 员工餐厅gnos 8 员工餐厅n限时优惠ller is financial 员工餐厅nsolidation software that supports 员工餐厅mplete close, 员工餐厅nsolidate 和 report process"
+  },
+  {
+    "abbreviation": "Corby",
+    "full_name": "Landscape system",
+    "zh_full_name": "Landscape system",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "COS",
+    "full_name": "Customer order system",
+    "zh_full_name": "客户订单系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "Co-worker",
+    "full_name": "Co-worker",
+    "zh_full_name": "员工餐厅-worker",
+    "description": "This refers to an IKEA employee, but is typically used as a reference for store or warehouse staff.",
+    "zh_description": "This refers到 IKEA employee, but is typically used as reference用于store or warehouse staff."
+  },
+  {
+    "abbreviation": "CSC",
+    "full_name": "Customer Support Centre",
+    "zh_full_name": "客户 支持 中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CPU",
+    "full_name": "Central Parcel Unit",
+    "zh_full_name": "Central Parcel 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CQ",
+    "full_name": "ClearQuest",
+    "zh_full_name": "ClearQuest 任务跟踪工具",
+    "description": "IBM-Tool for project task tracking (e.g. change requests & defects)",
+    "zh_description": "IBM-工具用于project task tracking (e.g. change requests 和 defects)"
+  },
+  {
+    "abbreviation": "CRSS",
+    "full_name": "Change Request Solution Specification",
+    "zh_full_name": "变更 Request 解决方案 Specification",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CSM",
+    "full_name": "Critical Situation Manager",
+    "zh_full_name": "Critical Situation Manager",
+    "description": "Responsible for a MBCI",
+    "zh_description": "Responsible用于 MBCI"
+  },
+  {
+    "abbreviation": "CTE",
+    "full_name": "Common Test Environment",
+    "zh_full_name": "员工餐厅mmon 测试 环境",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CTEF",
+    "full_name": "Common Test Environment Functional",
+    "zh_full_name": "员工餐厅mmon 测试 环境 Functional",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CWIS",
+    "full_name": "Central Warehousing Information Service",
+    "zh_full_name": "Central Warehousing Info退货授权tion 服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DA",
+    "full_name": "Design Authority",
+    "zh_full_name": "设计 授权",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DBA",
+    "full_name": "Database Administrator",
+    "zh_full_name": "Database Administrator",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DC",
+    "full_name": "Data Centre",
+    "zh_full_name": "数据 中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DT / DC",
+    "full_name": "Distribution Terminal / Distribution Center",
+    "zh_full_name": "配送终端 / 配送中心",
+    "description": "Warehouse that replenishes IKEA Stores and CDCs",
+    "zh_description": "仓库 that replenishes IKEA Stores和CDCs"
+  },
+  {
+    "abbreviation": "DDC",
+    "full_name": "Direct Delivery to Customer",
+    "zh_full_name": "直接送达客户",
+    "description": "Orders directly delivered from supplier as home deliveries to end customer with trans-shipment at CDC terminal and hub.",
+    "zh_description": "O零售方向ers direc税务地点y delivered从supplier as home deliveries到end customer带trans-shipment at CDC terminal和hub."
+  },
+  {
+    "abbreviation": "",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "Articles that are either produced only when a customer has placed an order or articles that are stocked at the supplier",
+    "zh_description": "Articles that are either produced only when customer has placed o零售方向er or articles that are stocked at supplier"
+  },
+  {
+    "abbreviation": "DEDU",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DMG",
+    "full_name": "Distribution Mix Group.",
+    "zh_full_name": "配送 Mix Group.",
+    "description": "Purchase price of a product, depending on its distribution method.",
+    "zh_description": "采购 price的 product, depending on its distribution method."
+  },
+  {
+    "abbreviation": "DO",
+    "full_name": "Delivery Options",
+    "zh_full_name": "配送 Options",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DPOP",
+    "full_name": "Develop the Product Offer Process",
+    "zh_full_name": "Develop 产品 Offer 流程",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DS",
+    "full_name": "Distribution Service",
+    "zh_full_name": "配送服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DT / DC",
+    "full_name": "Distribution Terminal / Distribution Center",
+    "zh_full_name": "配送终端 / 配送中心",
+    "description": "Warehouse that replenishes Stores.",
+    "zh_description": "仓库 that replenishes Stores."
+  },
+  {
+    "abbreviation": "DTE",
+    "full_name": "Developer Test Environment",
+    "zh_full_name": "Developer 测试 环境",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DTS",
+    "full_name": "DTS Holding Sp. z o.o.",
+    "zh_full_name": "DTS Holding Sp. z o.o.",
+    "description": "A Transport Service Provider in Poland",
+    "zh_description": "运输服务提供商 in Poland"
+  },
+  {
+    "abbreviation": "DUC",
+    "full_name": "Design Use Case",
+    "zh_full_name": "设计 Use Case",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DVM",
+    "full_name": "Data Value Map",
+    "zh_full_name": "数据价值映射",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DWP",
+    "full_name": "Dimension Weight & Packaging",
+    "zh_full_name": "Dimension Weight 和 Packaging",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "E2E",
+    "full_name": "End-to-End",
+    "zh_full_name": "结束-to-结束",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EAI",
+    "full_name": "Enterprise Application Integration",
+    "zh_full_name": "Enterprise Application 集成",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ECDD",
+    "full_name": "Estimated Customer Delivery Date",
+    "zh_full_name": "Estimated 客户 配送 Date",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "e-Comm",
+    "full_name": "e-Commerce",
+    "zh_full_name": "电子商务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EDS",
+    "full_name": "End Date Sales",
+    "zh_full_name": "停售日期",
+    "description": "End Date Sales, the last day a product should be sold",
+    "zh_description": "停售日期, last day product should be sold"
+  },
+  {
+    "abbreviation": "EMEA",
+    "full_name": "Europe, Middle East and Africa",
+    "zh_full_name": "Europe, Middle East和Africa",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ESP",
+    "full_name": "External Service Provider",
+    "zh_full_name": "外部 服务 Provider",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FeX",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FIT",
+    "full_name": "Feature Interaction Test",
+    "zh_full_name": "功能交互测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FR",
+    "full_name": "Functional Requirements",
+    "zh_full_name": "Functional Requirements",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FS",
+    "full_name": "Files System",
+    "zh_full_name": "Files 系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "Fulfilment Store",
+    "full_name": "Fulfilment Store",
+    "zh_full_name": "履约门店",
+    "description": "A fulfilment store is an IKEA store given the extra task, based either lead-time considerations towards the customer and/or by economic reasons, to be the first choice to execute “picking & dispatch” services for Customer Orders, both generated in the store and by customers on-line; within a pre-defined geographical market and distribution area.",
+    "zh_description": "履约门店 is IKEA store given extra task, based either lead-time 员工餐厅nsiderations towa零售方向s customer and/or按快速结账nomic reasons,到be first choice到execute “picking 和 dispatch” services用于客户 O零售方向ers, both generated in store和by customers on-line; within pre-defined geographical market和distribution area."
+  },
+  {
+    "abbreviation": "GCT",
+    "full_name": "Global Configuration Team",
+    "zh_full_name": "全局 员工餐厅nfiguration Team",
+    "description": "It delivers EU Store Orders and eCom, which Cutovers are part of and also SOM WIP, iSell, iSOM, IIP, NWP etc.",
+    "zh_description": "It delivers EU 门店 O零售方向ers和快速结账m, which Cutovers are part的and also SOM WIP, iSell, iSOM, IIP, NWP etc."
+  },
+  {
+    "abbreviation": "GDPR",
+    "full_name": "General Data Protection Regulation",
+    "zh_full_name": "General 数据 Protection Regulation",
+    "description": "Live 25-May-2018",
+    "zh_description": "Live 25-May-2018"
+  },
+  {
+    "abbreviation": "GINT",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GPP",
+    "full_name": "Global Parcel Project",
+    "zh_full_name": "全局 Parcel 项目",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "GPS",
+    "full_name": "Global Purchasing System",
+    "zh_full_name": "全局 Purchasing 系统",
+    "description": "An application for purchasing and legal department to allow the handling of purchase orders and consignment flow.",
+    "zh_description": "application用于purchasing和legal department到allow handling的purchase o零售方向ers和寄售 flow."
+  },
+  {
+    "abbreviation": "GRP",
+    "full_name": "Global Release Programme",
+    "zh_full_name": "全局 发布 Programme",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HLD",
+    "full_name": "High Level Design",
+    "zh_full_name": "High 水平 设计",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HSG",
+    "full_name": "Handling and Storage of Goods",
+    "zh_full_name": "处理和Storage的Goods",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IBIS",
+    "full_name": "IKEA Business Intelligence System",
+    "zh_full_name": "IKEA 业务 Intelligence 系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IBES",
+    "full_name": "Intermediate Basic Ecommerce Solution",
+    "zh_full_name": "Intermediate Basic 快速结账mmerce 解决方案",
+    "description": "Interim solution at the country level to support online purchases, but requiring customers to “click and collect”. Typically used with IRW It will eventually be de-commissioned.",
+    "zh_description": "Interim solution at 员工餐厅untry level到support online purchases, but requiring customers到“click和员工餐厅llect”. Typically used带IRW It will eventually be de-员工餐厅mmissioned."
+  },
+  {
+    "abbreviation": "IBS",
+    "full_name": "IKEA Business Solution",
+    "zh_full_name": "IKEA商业解决方案",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICH",
+    "full_name": "ICP Content Hub",
+    "zh_full_name": "ICP 员工餐厅ntent Hub",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICI",
+    "full_name": "Integration Contract Information",
+    "zh_full_name": "集成 员工餐厅ntract Info退货授权tion",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICN",
+    "full_name": "IKEA Corp Network",
+    "zh_full_name": "IKEA 员工餐厅rp 网络",
+    "description": "Firewall, LAN etc",
+    "zh_description": "Firewall, LAN etc"
+  },
+  {
+    "abbreviation": "ICM",
+    "full_name": "IKEA Customer Master",
+    "zh_full_name": "IKEA客户主数据",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICOW",
+    "full_name": "Co-Worker frontend",
+    "zh_full_name": "员工餐厅-Worker frontend",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ICP",
+    "full_name": "Ikea Commerce Platform",
+    "zh_full_name": "IKEA商业平台",
+    "description": "This is catch all term for the ecommerce platform with New Web as the base.",
+    "zh_description": "This is catch all term用于 快速结账mmerce platform带New Web as base."
+  },
+  {
+    "abbreviation": "ID",
+    "full_name": "Integration Design",
+    "zh_full_name": "集成 设计",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "iDesk",
+    "full_name": "iDesk is the name for BMC Remedy IT",
+    "zh_full_name": "iDesk is name用于BMC Remedy IT",
+    "description": "A tool that uses the ITIL v.3 foundation and provides IKEA a base for IT Service Management",
+    "zh_description": "tool that uses ITIL v.3 foundation和provides IKEA base用于IT 服务 管理"
+  },
+  {
+    "abbreviation": "IDRS",
+    "full_name": "IKEA Data Routing System",
+    "zh_full_name": "IKEA 数据 Routing 系统",
+    "description": "Integration solution used by IKEA for a number of year. Currently in the process of being replaces",
+    "zh_description": "集成 solution used按IKEA用于 number的year. Curren税务地点y in process的being replaces"
+  },
+  {
+    "abbreviation": "IE",
+    "full_name": "Ireland",
+    "zh_full_name": "Ireland",
+    "description": "Standard country code",
+    "zh_description": "Standa零售方向 员工餐厅untry 员工餐厅de"
+  },
+  {
+    "abbreviation": "IHP",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IIP",
+    "full_name": "IKEA Integration Platform",
+    "zh_full_name": "IKEA集成平台",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IKEA",
+    "full_name": "Ingvar Kamprad Elmtaryd Agunnaryd",
+    "zh_full_name": "英格瓦·坎普拉德·埃尔姆塔里德·阿根纳里德",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IKSC",
+    "full_name": "IKEA Service Center",
+    "zh_full_name": "IKEA 服务 中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ILT",
+    "full_name": "Indicative Lead Time",
+    "zh_full_name": "Indicative Lead Time",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IOPG",
+    "full_name": "IKEA Online Payment Gateway",
+    "zh_full_name": "IKEA在线支付网关",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IoS",
+    "full_name": "IKEA of Sweden",
+    "zh_full_name": "IKEA的Sweden",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IOWSP",
+    "full_name": "Online Web Services Proxy",
+    "zh_full_name": "Online Web Services Proxy",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IPOS",
+    "full_name": "IKEA Point of Sale",
+    "zh_full_name": "IKEA 销售点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IPPE",
+    "full_name": "IKEA Pre-production Environment",
+    "zh_full_name": "IKEA 预生产环境",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IPS",
+    "full_name": "IKEA Procurement Solution",
+    "zh_full_name": "IKEA Procurement 解决方案",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IPT",
+    "full_name": "Integrated Performance Test",
+    "zh_full_name": "Integrated Perfo退货授权nce 测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "iPTE",
+    "full_name": "Integrated Project Test Environment",
+    "zh_full_name": "Integrated 项目测试环境",
+    "description": "More relaxed change control. Adherence to guidelines is based on self-control.",
+    "zh_description": "More relaxed change 员工餐厅n限时优惠l. Adherence到guidelines is based on self-员工餐厅n限时优惠l."
+  },
+  {
+    "abbreviation": "IRW",
+    "full_name": "IKEA Retail Web",
+    "zh_full_name": "IKEA零售网站",
+    "description": "This is the ‘old’s style ecommerce platform. Although some countries will adopt this platform initially, e intention is for it to be decommissioned in the near future.",
+    "zh_description": "This is ‘old’s style 快速结账mmerce platform. Although some 员工餐厅untries will adopt this platform initially, e intention is用于it到be d快速结账mmissioned in near future."
+  },
+  {
+    "abbreviation": "ISAG",
+    "full_name": "IKEA Supply AG",
+    "zh_full_name": "IKEA供应公司",
+    "description": "Owner of all goods in DT’s and CDC’s worldwide",
+    "zh_description": "Owner的all goods in DT’s和CDC’s worldwide"
+  },
+  {
+    "abbreviation": "ISAG DW",
+    "full_name": "IKEA Supply AG Data Warehouse",
+    "zh_full_name": "IKEA供应公司 数据 仓库",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ISC",
+    "full_name": "Integration Service Center",
+    "zh_full_name": "集成 服务 中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "Isell",
+    "full_name": "Sales order application used in stores and contact centre. Also providing back end sales order management functionality towards current IKEA web site (IRW) and SAMS",
+    "zh_full_name": "销售 o零售方向er application used in stores和员工餐厅ntact centre. Also providing back end 销售订单管理 functionality towa零售方向s current IKEA web site (IRW)和SAMS",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ISOM",
+    "full_name": "IKEA Sales Order Management",
+    "zh_full_name": "IKEA 销售订单管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ISS",
+    "full_name": "Integration (or Interface) Service Specification",
+    "zh_full_name": "集成 (or Interface) 服务 Specification",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ITAT",
+    "full_name": "IT Acceptance Test",
+    "zh_full_name": "IT Acceptance 测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ITF",
+    "full_name": "IT Foundation (proxy)",
+    "zh_full_name": "IT 基础 (proxy)",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ITM",
+    "full_name": "IKEA Transport Management",
+    "zh_full_name": "IKEA运输管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ITSA",
+    "full_name": "IT Solution Analyst",
+    "zh_full_name": "IT 解决方案 Analyst",
+    "description": "Role on IKEA side. Responsible for IT Requirements for QG2 and CRSS approval",
+    "zh_description": "Role on IKEA side. Responsible用于IT Requirements用于QG2和CRSS approval"
+  },
+  {
+    "abbreviation": "IWF",
+    "full_name": "IKEA Web Frontend",
+    "zh_full_name": "IKEA网页前端",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "JAZZ",
+    "full_name": "aka CLM - IBM test tool",
+    "zh_full_name": "aka CLM - IBM test tool",
+    "description": "Test-Tool eCommerce IBM Toolset",
+    "zh_description": "测试-工具 快速结账mmerce IBM Toolset"
+  },
+  {
+    "abbreviation": "KR",
+    "full_name": "South Korea",
+    "zh_full_name": "South Korea",
+    "description": "Standard country code for Republic of Korea (ROK)",
+    "zh_description": "Standa零售方向 员工餐厅untry 员工餐厅de用于Republic的Korea (ROK)"
+  },
+  {
+    "abbreviation": "KCI",
+    "full_name": "Keep Customer Informed",
+    "zh_full_name": "Keep 客户 Informed",
+    "description": "Communication with Customer, emails, sms",
+    "zh_description": "员工餐厅mmunication带客户, emails, sms"
+  },
+  {
+    "abbreviation": "Last Mile",
+    "full_name": "Last Mile",
+    "zh_full_name": "Last Mile",
+    "description": "Used with reference to the last transport leg e.g. from the hub to the customer. Last Mile is the delivery network that exists between LSC and customer doorstep.",
+    "zh_description": "Used带reference到 last transport leg e.g.从 hub到 customer. Last Mile is delivery network that exists between LSC和customer doorstep."
+  },
+  {
+    "abbreviation": "LATM",
+    "full_name": "Launch Acceptance Test Manager",
+    "zh_full_name": "上线 Acceptance 测试 Manager",
+    "description": "Revised version of term RATM.",
+    "zh_description": "Revised version的term RATM."
+  },
+  {
+    "abbreviation": "LCM",
+    "full_name": "Local Component Model",
+    "zh_full_name": "本地 员工餐厅mponent 模型",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LCR",
+    "full_name": "Launch Control Room",
+    "zh_full_name": "上线 员工餐厅n限时优惠l Room",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LIP",
+    "full_name": "Local Integration Point",
+    "zh_full_name": "本地 集成 点",
+    "description": "LIP is an integration point. Provided and maintained by IKEA Integration Service Center (ISC). Used only for integration - has no logic",
+    "zh_description": "LIP is integration point. Provided和maintained按IKEA 集成 服务 中心 (ISC). Used only用于integration - has no logic"
+  },
+  {
+    "abbreviation": "LLD",
+    "full_name": "Low Level Design",
+    "zh_full_name": "Low 水平 设计",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LPT",
+    "full_name": "Launch Planning Team",
+    "zh_full_name": "上线 规划 Team",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LSC",
+    "full_name": "Local Service Center (Hub)",
+    "zh_full_name": "本地服务中心 (Hub)",
+    "description": "Usually a holding room in a Store or a small warehouse owned and operated by the local Transport Service Provider in order to consolidate and merge orders for the last mile delivery",
+    "zh_description": "Usually holding room in 门店 or small warehouse owned和operated按 local 运输服务提供商 in o零售方向er到员工餐厅nsolidate和merge o零售方向ers用于 last mile delivery"
+  },
+  {
+    "abbreviation": "LTD",
+    "full_name": "Launch Test Description",
+    "zh_full_name": "上线 测试 Description",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LUEP",
+    "full_name": "Logistics Unit Establishment Process",
+    "zh_full_name": "物流 单元 Establishment 流程",
+    "description": "It describes the activities during an Establishment Project on a high level. The reader finds information how to conduct a site search, establish a new logistic unit or to extend, rent or retrofit a building.",
+    "zh_description": "It describes activities during Establishment 项目 on high level. reader finds info退货授权tion how到员工餐厅nduct site 展厅入口区rch, establish new logistic unit or到extend, rent or re限时优惠fit building."
+  },
+  {
+    "abbreviation": "MBCI",
+    "full_name": "Major Business Critical Incident",
+    "zh_full_name": "Major 业务 Critical Incident",
+    "description": "Any disruption in PROD (not test environments!) which causes impact on sales/revenue/co-worker/customer can be classified as an MBCI and will allow for Operations to free up a organisation to drive it to solution including an CSM, who will be the ‘incident lead’ and has extended mandate to resolve the incident",
+    "zh_description": "Any disruption in PROD (not test environments!) which causes impact on sales/revenue/员工餐厅-worker/customer can be classified as MBCI和will allow用于Operations到free up organisation到drive it到solution including CSM, who will be ‘incident lead’和has extended mandate到resolve incident"
+  },
+  {
+    "abbreviation": "MCDN",
+    "full_name": "Multichannel Distribution Network",
+    "zh_full_name": "Multichannel 配送 网络",
+    "description": "For example:",
+    "zh_description": "For example:"
+  },
+  {
+    "abbreviation": "",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "Multichannel Distribution Network - Central Europe (MCDN-CE)",
+    "zh_description": "Multichannel 配送 网络 - Central Europe (MCDN-CE)"
+  },
+  {
+    "abbreviation": "MCSDA",
+    "full_name": "Multichannel Service Delivery Area",
+    "zh_full_name": "Multichannel 服务 配送 Area",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MCT",
+    "full_name": "Multichannel Transformation",
+    "zh_full_name": "Multichannel TranSalesForceo退货授权tion",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MCTP",
+    "full_name": "Multichannel Transformation Programme",
+    "zh_full_name": "Multichannel TranSalesForceo退货授权tion Programme",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MDB",
+    "full_name": "Marketing database built on country databases and Cognos and Epsilon Campaign Manager.",
+    "zh_full_name": "营销数据库 built on 员工餐厅untry databases和员工餐厅gnos和Epsilon Campaign Manager.",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MFC",
+    "full_name": "Material Flow Control (Management)",
+    "zh_full_name": "Material 流程 员工餐厅n限时优惠l (管理)",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MFLU",
+    "full_name": "Multifunctional Logistics Unit",
+    "zh_full_name": "多功能物流单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MFU",
+    "full_name": "Multiple Fulfilment Unit",
+    "zh_full_name": "Multiple 履约 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MHS",
+    "full_name": "M",
+    "zh_full_name": "M",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MLSS",
+    "full_name": "Multichannel Logistics Setup for Stores",
+    "zh_full_name": "Multichannel 物流 Setup用于Stores",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MoM",
+    "full_name": "Minutes of Meeting",
+    "zh_full_name": "会议纪要",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MTE",
+    "full_name": "Multiple Test Environments",
+    "zh_full_name": "Multiple 测试 Environments",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MVP",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NCP",
+    "full_name": "Network and Capacity Planning",
+    "zh_full_name": "网络和Capacity 规划",
+    "description": "It is a system that consists of Supply Chain matrix and Capacity Planning.",
+    "zh_description": "It is system that 员工餐厅nsists的供应 链 matrix和Capacity 规划."
+  },
+  {
+    "abbreviation": "NFR",
+    "full_name": "Non Functional Requirements",
+    "zh_full_name": "非功能需求",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NFT",
+    "full_name": "Non Functional Tests",
+    "zh_full_name": "Non Functional Tests",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NWP",
+    "full_name": "New Web Platform",
+    "zh_full_name": "新Web平台",
+    "description": "New web and ecommerce platform which will ultimately replace IRW.",
+    "zh_description": "New web和快速结账mmerce platform which will ultimately replace IRW."
+  },
+  {
+    "abbreviation": "OCH",
+    "full_name": "Oracle Customer Hub",
+    "zh_full_name": "Oracle 客户 Hub",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ODI",
+    "full_name": "Oracle Data Integrator",
+    "zh_full_name": "Oracle 数据 Integrator",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OEDT",
+    "full_name": "One Environment Deployment Team",
+    "zh_full_name": "One 环境 Deployment Team",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OEDU",
+    "full_name": "One Environment & Deployment Unit",
+    "zh_full_name": "One 环境 和 Deployment 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OLA",
+    "full_name": "Operational Level Agreement",
+    "zh_full_name": "运营水平协议",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OMS",
+    "full_name": "Order management system",
+    "zh_full_name": "订单管理系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OPAM",
+    "full_name": "Operational Architecture Model",
+    "zh_full_name": "运营 架构 模型",
+    "description": "It describes the technical architecture",
+    "zh_description": "It describes technical architecture"
+  },
+  {
+    "abbreviation": "OPP",
+    "full_name": "Online Payment Process",
+    "zh_full_name": "Online Payment 流程",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ORT",
+    "full_name": "Operational Readiness Test",
+    "zh_full_name": "运营就绪测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OSB",
+    "full_name": "Oracle Service Bus",
+    "zh_full_name": "Oracle 服务 Bus",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OSS",
+    "full_name": "Operations & Shared Services",
+    "zh_full_name": "Operations 和 Shared Services",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "Pbi",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "Pbi problem indication warum problem",
+    "zh_description": "Pbi problem indication warum problem"
+  },
+  {
+    "abbreviation": "Pke",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "Pke problem known error weiß was für ein prolem",
+    "zh_description": "Pke problem known error weiß was für ein prolem"
+  },
+  {
+    "abbreviation": "Pr",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "Pr problem report wird mit release geliefert durch developer",
+    "zh_description": "Pr 问题报告 wi零售方向 mit release geliefert durch developer"
+  },
+  {
+    "abbreviation": "PAT",
+    "full_name": "Production Acceptance Test",
+    "zh_full_name": "Production Acceptance 测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PBI",
+    "full_name": "Problem Indication",
+    "zh_full_name": "Problem Indication",
+    "description": "The first step to identify that a problem exists and why. (Predecessor of PKE and PR)",
+    "zh_description": "first step到identify that problem exists和why. (Predecessor的PKE和PR)"
+  },
+  {
+    "abbreviation": "PCI DSS",
+    "full_name": "Payment Card Industry Data Security Standard",
+    "zh_full_name": "Payment Ca零售方向 Industry 数据 Security Standa零售方向",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PDI",
+    "full_name": "Project Directive",
+    "zh_full_name": "项目 Directive",
+    "description": "Target direction for a project (after pre-study). Contains time line. Steering committee to decide on this project directive.",
+    "zh_description": "目标 direction用于 project (after pre-study). 员工餐厅ntains time line. 管理层 员工餐厅mmittee到decide on this project directive."
+  },
+  {
+    "abbreviation": "PGLS",
+    "full_name": "Post Go Live Support",
+    "zh_full_name": "销售点标识t Go Live 支持",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PKE",
+    "full_name": "Problem Known Error",
+    "zh_full_name": "Problem Known Error",
+    "description": "The problem is acknowledged, but not fixed yet. (Successor of PBI and predecessor of PR)",
+    "zh_description": "problem is acknowledged, but not fixed yet. (Successor的PBI和predecessor的PR)"
+  },
+  {
+    "abbreviation": "PI",
+    "full_name": "Project Increment",
+    "zh_full_name": "项目 Increment",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PIP",
+    "full_name": "Product in page",
+    "zh_full_name": "页面中的商品",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PL",
+    "full_name": "Poland",
+    "zh_full_name": "Poland",
+    "description": "Standard country code",
+    "zh_description": "Standa零售方向 员工餐厅untry 员工餐厅de"
+  },
+  {
+    "abbreviation": "PL",
+    "full_name": "Public Launch",
+    "zh_full_name": "Public 上线",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PMA",
+    "full_name": "Primary Market Area",
+    "zh_full_name": "Primary 市场区域",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PMR",
+    "full_name": "IBM Technical Support Problem Management Record",
+    "zh_full_name": "IBM Technical 支持 Problem 管理 R快速结账零售方向",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PO",
+    "full_name": "Product Owner",
+    "zh_full_name": "产品负责人",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PPE",
+    "full_name": "Pre-production environment (non-functional)",
+    "zh_full_name": "预生产环境 (non-functional)",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PR",
+    "full_name": "Problem Report",
+    "zh_full_name": "问题报告",
+    "description": "Developers have fixed the issue and it is solved with the next release. (Successor of PBI and PKE)",
+    "zh_description": "Developers have fixed issue和it is solved带 next release. (Successor的PBI和PKE)"
+  },
+  {
+    "abbreviation": "PRA",
+    "full_name": "Product Risk Analysis",
+    "zh_full_name": "产品风险分析",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PROD",
+    "full_name": "Production environment",
+    "zh_full_name": "生产环境",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PT",
+    "full_name": "Performance Test",
+    "zh_full_name": "Perfo退货授权nce 测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PTE-DEV",
+    "full_name": "Project Test Environment Development",
+    "zh_full_name": "项目测试环境 开发",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PTE-F",
+    "full_name": "Project Test Environment Functional",
+    "zh_full_name": "项目测试环境 Functional",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PTE-TST",
+    "full_name": "Project Test Environment Test",
+    "zh_full_name": "项目测试环境 测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PuP",
+    "full_name": "Pick up Point",
+    "zh_full_name": "自提点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "QA",
+    "full_name": "Quality Analyst",
+    "zh_full_name": "质量 Analyst",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "QC",
+    "full_name": "Quality Center",
+    "zh_full_name": "质量 中心",
+    "description": "Now called HP ALM.",
+    "zh_description": "Now called HP ALM."
+  },
+  {
+    "abbreviation": "QTP",
+    "full_name": "Quick Test Professional",
+    "zh_full_name": "Quick 测试 Professional",
+    "description": "Now called HP UFT.",
+    "zh_description": "Now called HP UFT."
+  },
+  {
+    "abbreviation": "RATM",
+    "full_name": "Release Acceptance Test Manager",
+    "zh_full_name": "发布验收测试经理",
+    "description": "Superseded by the term LATM.",
+    "zh_description": "Superseded按 term LATM."
+  },
+  {
+    "abbreviation": "RIX",
+    "full_name": "Retail information Exchange contains range and price information as well as stock availability and calculations of stock availability on BU level",
+    "zh_full_name": "Retail info退货授权tion Exchange 员工餐厅ntains range和price info退货授权tion as well as stock availability和calculations的stock availability on BU level",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RLD",
+    "full_name": "Release Launch Description",
+    "zh_full_name": "发布 上线 Description",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RIIG",
+    "full_name": "Retailers Inside IKEA Group",
+    "zh_full_name": "IKEA集团内零售商",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ROIG",
+    "full_name": "Rest of IKEA Group",
+    "zh_full_name": "Rest的宜家集团",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ROIG",
+    "full_name": "Retailers Outside IKEA Group",
+    "zh_full_name": "IKEA集团外零售商",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RTD",
+    "full_name": "Release Test Description",
+    "zh_full_name": "发布 测试 Description",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RtD",
+    "full_name": "Ready to Deploy",
+    "zh_full_name": "准备部署",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RtR",
+    "full_name": "Ready to Release",
+    "zh_full_name": "准备发布",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RtS",
+    "full_name": "Ready to Support",
+    "zh_full_name": "准备支持",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RU",
+    "full_name": "Russia",
+    "zh_full_name": "Russia",
+    "description": "Standard country code",
+    "zh_description": "Standa零售方向 员工餐厅untry 员工餐厅de"
+  },
+  {
+    "abbreviation": "RU",
+    "full_name": "Regional Unit",
+    "zh_full_name": "Regional 单元",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SAD",
+    "full_name": "Software Architecture Document",
+    "zh_full_name": "Software 架构 文档",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SAF-T",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SAMS",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SBC",
+    "full_name": "Sterling Business Center",
+    "zh_full_name": "Sterling 业务 中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SBF",
+    "full_name": "Service Business Fulfilment",
+    "zh_full_name": "服务业务履约",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SBI",
+    "full_name": "Sterling Business Intelligence",
+    "zh_full_name": "Sterling 业务 Intelligence",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SCM",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SD",
+    "full_name": "Solution Design",
+    "zh_full_name": "解决方案 设计",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SDM3 (SDMMM)",
+    "full_name": "Service Delivery Management Maturity Model",
+    "zh_full_name": "服务 配送 管理 Maturity 模型",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SELL",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SIT",
+    "full_name": "System Integration Test",
+    "zh_full_name": "系统 集成 测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SLF",
+    "full_name": "Service Level Fulfilment",
+    "zh_full_name": "服务水平履约",
+    "description": "Application Management (AM",
+    "zh_description": "Application 管理 (AM"
+  },
+  {
+    "abbreviation": "SOA",
+    "full_name": "Service Oriented Architecture",
+    "zh_full_name": "服务 Oriented 架构",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SOF",
+    "full_name": "Sales Order Fulfilment",
+    "zh_full_name": "销售订单履约",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SOIA",
+    "full_name": "Sales Order Integration Aggregation",
+    "zh_full_name": "销售订单集成聚合",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SOM",
+    "full_name": "Sales Order Management",
+    "zh_full_name": "销售订单管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SOM WIP",
+    "full_name": "Warehouse Integration Project",
+    "zh_full_name": "仓库 集成 项目",
+    "description": "Astro, Centiro, CWIS",
+    "zh_description": "As限时优惠, Centiro, CWIS"
+  },
+  {
+    "abbreviation": "SPI",
+    "full_name": "Sensitive Personal Data",
+    "zh_full_name": "Sensitive Personal 数据",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SPOC",
+    "full_name": "Single Point of Contact",
+    "zh_full_name": "单一联络点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SPR",
+    "full_name": "Sales Product",
+    "zh_full_name": "销售商品",
+    "description": "Article numbers that were created out of other articles that are in the same set, e.g. sofa + sofa cover.",
+    "zh_description": "Article numbers that were created out的other articles that are in same set, e.g. sofa + sofa 员工餐厅ver."
+  },
+  {
+    "abbreviation": "SQS",
+    "full_name": "Service Quality Summary",
+    "zh_full_name": "服务质量摘要",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SRD",
+    "full_name": "Solution Release Description",
+    "zh_full_name": "解决方案 发布 Description",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SRM",
+    "full_name": "Service Request Management",
+    "zh_full_name": "服务请求管理",
+    "description": "iDesk",
+    "zh_description": "iDesk"
+  },
+  {
+    "abbreviation": "SSC",
+    "full_name": "Shared Services Center",
+    "zh_full_name": "Shared Services 中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ST",
+    "full_name": "System Test",
+    "zh_full_name": "系统 测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "STMS",
+    "full_name": "new IKEA Transport Management System",
+    "zh_full_name": "new IKEA运输管理 系统",
+    "description": "STMS is planned to replace the legacy transportation solution ‘CNS’",
+    "zh_description": "STMS is planned到replace legacy transportation solution ‘CNS’"
+  },
+  {
+    "abbreviation": "SV",
+    "full_name": "Service Virtualization",
+    "zh_full_name": "服务 Virtualization",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SV&T",
+    "full_name": "Service Validation & Testing",
+    "zh_full_name": "服务 验证 和 Testing",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "T#",
+    "full_name": "Tertial",
+    "zh_full_name": "Tertial",
+    "description": "Refers to a set range of months within a company's financial/fiscal/operating Year. Where ‘Quarter' refers to four 3-months periods, ‘Tertial’ refers to three 4-months periods.",
+    "zh_description": "Refers到 set range的months within 员工餐厅mpany's financial/fiscal/operating Year. Where ‘Quarter' refers到four 3-months periods, ‘Tertial’ refers到three 4-months periods."
+  },
+  {
+    "abbreviation": "TAL",
+    "full_name": "Target Application Landscape",
+    "zh_full_name": "目标 Application Landscape",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TA",
+    "full_name": "Test Automation",
+    "zh_full_name": "测试 Automation",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TC",
+    "full_name": "Test Center",
+    "zh_full_name": "测试 中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TDM",
+    "full_name": "Test Data Management",
+    "zh_full_name": "测试 数据 管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TM",
+    "full_name": "Test Manager or Test Management",
+    "zh_full_name": "测试 Manager or 测试 管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "Trunk Line",
+    "full_name": "Trunk Line is the delivery network that exists between CDC and LSC.",
+    "zh_full_name": "Trunk Line is delivery network that exists between CDC和LSC.",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "TSP",
+    "full_name": "Transport Service Provider",
+    "zh_full_name": "运输服务提供商",
+    "description": "Not ‘Transport & Service Provider’.",
+    "zh_description": "Not ‘Transport 和 服务 Provider’."
+  },
+  {
+    "abbreviation": "UAT",
+    "full_name": "User Acceptance Test",
+    "zh_full_name": "用户验收测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "UFT",
+    "full_name": "Unified Functional Testing",
+    "zh_full_name": "Unified Functional Testing",
+    "description": "Formerly called QTP, an HP tool for test automation.",
+    "zh_description": "Formerly called QTP, HP tool用于test automation."
+  },
+  {
+    "abbreviation": "UIT",
+    "full_name": "User Interaction Test",
+    "zh_full_name": "User Interaction 测试",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "UOM",
+    "full_name": "",
+    "zh_full_name": "",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "VICO",
+    "full_name": "Virtual Customer Orders",
+    "zh_full_name": "Virtual 客户 O零售方向ers",
+    "description": "Connects IKEA systems with the warehouse management system (ASTRO) which plan and pick sales orders into consignments.",
+    "zh_description": "员工餐厅nnects IKEA systems带 仓储管理系统 (AS限时优惠) which plan和pick sales o零售方向ers into 寄售s."
+  },
+  {
+    "abbreviation": "VS",
+    "full_name": "Value Stream",
+    "zh_full_name": "价值 Stream",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "VIP",
+    "full_name": "Validation in Production",
+    "zh_full_name": "验证 in Production",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WCS",
+    "full_name": "Web Center Sites",
+    "zh_full_name": "Web 中心 Sites",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WED",
+    "full_name": "Web eCommerce Digital",
+    "zh_full_name": "Web 快速结账mmerce Digital",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WGC",
+    "full_name": "Warehousing Global Console",
+    "zh_full_name": "Warehousing 全局 员工餐厅nsole",
+    "description": "Central information and control tool beyond multiple DTs/CDCs. Includes rules and priorities",
+    "zh_description": "Central info退货授权tion和员工餐厅n限时优惠l tool beyond multiple DTs/CDCs. Includes rules和priorities"
+  },
+  {
+    "abbreviation": "WIP",
+    "full_name": "Work In Progress",
+    "zh_full_name": "工作 In Progress",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WIS",
+    "full_name": "Warehouse Information Service",
+    "zh_full_name": "仓储信息服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WMS",
+    "full_name": "Warehouse Management System",
+    "zh_full_name": "仓储管理系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "WTP",
+    "full_name": "Warehouse Technical Platform",
+    "zh_full_name": "仓库 Technical 平台",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ACR",
+    "full_name": "Accountable; Responsible; Contributor",
+    "zh_full_name": "Ac员工餐厅untable; Responsible; 员工餐厅ntributor",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "AOS",
+    "full_name": "Add-On Sale",
+    "zh_full_name": "Add-On Sale",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ASSQ",
+    "full_name": "Assigned Sales Space Quantity",
+    "zh_full_name": "分配销售空间数量",
+    "description": "The amount of articles assigned Sales Locations in store.",
+    "zh_description": "amount的articles assigned 销售 Locations in store."
+  },
+  {
+    "abbreviation": "AVIN",
+    "full_name": "Availability Information",
+    "zh_full_name": "可得性 Info退货授权tion",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "BTI",
+    "full_name": "Breath Taking Item",
+    "zh_full_name": "爆款商品",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CA",
+    "full_name": "Core Area",
+    "zh_full_name": "核心区域",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CCI",
+    "full_name": "Customer & Consumer Insights",
+    "zh_full_name": "客户 和 员工餐厅nsumer Insights",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CDC",
+    "full_name": "Customer Distribution Centre",
+    "zh_full_name": "客户配送中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CEA",
+    "full_name": "Customer Experience Activity",
+    "zh_full_name": "客户体验 活动",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CFB",
+    "full_name": "Customer Fullfilment Backbone",
+    "zh_full_name": "客户 全服务filment 骨干",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CFF",
+    "full_name": "Customer Fullfilment Flow",
+    "zh_full_name": "客户 全服务filment 流程",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CMP",
+    "full_name": "Customer Meeting Point",
+    "zh_full_name": "客户会面点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "COF",
+    "full_name": "CPS Operational Figures",
+    "zh_full_name": "CPS 运营 Figures",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "COPQ",
+    "full_name": "Cost of Poor Quality",
+    "zh_full_name": "员工餐厅st的Poor 质量",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "COS",
+    "full_name": "Customer Order System",
+    "zh_full_name": "客户订单系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CP",
+    "full_name": "Consolidation Point",
+    "zh_full_name": "员工餐厅nsolidation 点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CPA",
+    "full_name": "Customer Perceived Availability",
+    "zh_full_name": "客户 Perceived 可得性",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CPS",
+    "full_name": "Customer Picking Service",
+    "zh_full_name": "客户拣货服务",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CPT",
+    "full_name": "Customer Process Time",
+    "zh_full_name": "客户 流程 Time",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CRS",
+    "full_name": "Common Retail Solution",
+    "zh_full_name": "通用零售解决方案",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CSLS",
+    "full_name": "Central Sales Location Structure",
+    "zh_full_name": "Central 销售位置结构",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CSP",
+    "full_name": "Common Store Planning",
+    "zh_full_name": "员工餐厅mmon 门店 规划",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CT",
+    "full_name": "Commercial Team",
+    "zh_full_name": "员工餐厅mmercial Team",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "CWT",
+    "full_name": "Customer Waiting Time (for Handout)",
+    "zh_full_name": "客户 Waiting Time (for Handout)",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DC",
+    "full_name": "Distribution Centre",
+    "zh_full_name": "配送中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DD",
+    "full_name": "Direct Delivery",
+    "zh_full_name": "Direct 配送",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DDC",
+    "full_name": "Direct Delivery Customer",
+    "zh_full_name": "直送客户",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DDP",
+    "full_name": "Direct Delivery Point",
+    "zh_full_name": "Direct 配送 点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DFR",
+    "full_name": "Density & Filling Rate",
+    "zh_full_name": "Density 和 Filling Rate",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DMD",
+    "full_name": "Demand",
+    "zh_full_name": "Demand",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DRP",
+    "full_name": "Distribution Requirements Planning",
+    "zh_full_name": "配送 Requirements 规划",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DSP",
+    "full_name": "Demand & Supply Planning",
+    "zh_full_name": "需求与供应规划",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DTFP",
+    "full_name": "Door to Floor Point",
+    "zh_full_name": "Door到Floor 点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DTFP",
+    "full_name": "Door to Floor Point +",
+    "zh_full_name": "Door到Floor 点 +",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "DWP",
+    "full_name": "Dimension, Weight & Packaging",
+    "zh_full_name": "Dimension, Weight 和 Packaging",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EDS",
+    "full_name": "End Date Sale",
+    "zh_full_name": "结束 Date Sale",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ELF",
+    "full_name": "European Low Flow",
+    "zh_full_name": "European Low 流程",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "EWS",
+    "full_name": "Expected Weekly Sales",
+    "zh_full_name": "Expected 周ly 销售",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "FMS",
+    "full_name": "Fulfilment Management Solutions",
+    "zh_full_name": "履约 管理 Solutions",
+    "description": "FMS is the system infrastructure which will replace MHS",
+    "zh_description": "FMS is system infrastructure which will replace MHS"
+  },
+  {
+    "abbreviation": "GM",
+    "full_name": "Gross Margin",
+    "zh_full_name": "Gross Margin",
+    "description": "Percentage Profit after taking away cost to make",
+    "zh_description": "Percentage Profit after taking away 员工餐厅st到make"
+  },
+  {
+    "abbreviation": "GNC",
+    "full_name": "Global Naming Convention",
+    "zh_full_name": "全局命名规范",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HDC",
+    "full_name": "Home Delivery Code",
+    "zh_full_name": "居家 配送 员工餐厅de",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "HFB",
+    "full_name": "Home Furnishing Business",
+    "zh_full_name": "家居事业",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IOS",
+    "full_name": "IKEA of Sweden",
+    "zh_full_name": "IKEA的Sweden",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "IRL",
+    "full_name": "Individual Replenishment Level",
+    "zh_full_name": "Individual Replenishment 水平",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "ISA",
+    "full_name": "Internal Service Agreement",
+    "zh_full_name": "Internal 服务 协议",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "KPI",
+    "full_name": "Key Performance Indicator",
+    "zh_full_name": "关键绩效指标",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LSC",
+    "full_name": "Local Service Centre",
+    "zh_full_name": "本地服务中心",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "LSLS",
+    "full_name": "Local Sales Location Structure",
+    "zh_full_name": "本地 销售位置结构",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MAA",
+    "full_name": "Merchandise Administrative Application",
+    "zh_full_name": "Merchandise Administrative Application",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MHE",
+    "full_name": "Mechanical Handling Equipment",
+    "zh_full_name": "Mechanical 处理 Equipment",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MHS",
+    "full_name": "Mobel Hus System",
+    "zh_full_name": "Mobel Hus 系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MM",
+    "full_name": "Market Manager",
+    "zh_full_name": "市场 Manager",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "MOH",
+    "full_name": "Max-On-Hand",
+    "zh_full_name": "Max-On-Hand",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "NCA",
+    "full_name": "Non Conformity Advisory",
+    "zh_full_name": "Non 员工餐厅nformity Advisory",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OAF",
+    "full_name": "One Aligned Forecast",
+    "zh_full_name": "One Aligned Forecast",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OMQ",
+    "full_name": "One More Question",
+    "zh_full_name": "One More Question",
+    "description": "Asking 1 more question to clarify details can make the difference between a bad or good customer experience",
+    "zh_description": "Asking 1 more question到clarify details can make difference between bad or good 客户体验"
+  },
+  {
+    "abbreviation": "OSA",
+    "full_name": "On-Shelf Availability",
+    "zh_full_name": "货架可得性",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OTD",
+    "full_name": "On-Time Delivery",
+    "zh_full_name": "On-Time 配送",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "OTW",
+    "full_name": "Open The Wallet",
+    "zh_full_name": "Open Wallet",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PA",
+    "full_name": "Product Area",
+    "zh_full_name": "产品 Area",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PCM",
+    "full_name": "Product Change Management",
+    "zh_full_name": "产品变更管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PI",
+    "full_name": "Performance Indicator",
+    "zh_full_name": "Perfo退货授权nce 指标",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PMA",
+    "full_name": "Primary Market Area",
+    "zh_full_name": "Primary 市场区域",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PPT",
+    "full_name": "Picking Process Time",
+    "zh_full_name": "Picking 流程 Time",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PSS",
+    "full_name": "Physical Store Structure",
+    "zh_full_name": "Physical 门店 Structure",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "PTAG",
+    "full_name": "Price Tag",
+    "zh_full_name": "价格标签",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RA",
+    "full_name": "Range Area",
+    "zh_full_name": "范围 Area",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RDT",
+    "full_name": "Radio Data Terminal",
+    "zh_full_name": "Radio 数据 Terminal",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RP",
+    "full_name": "Replenishment Point",
+    "zh_full_name": "Replenishment 点",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RS",
+    "full_name": "Range Structure",
+    "zh_full_name": "范围 Structure",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "RSSQ",
+    "full_name": "Recommended Sales Space Quantity",
+    "zh_full_name": "推荐销售空间数量",
+    "description": "The recommended amount of stock we have available on shop floor",
+    "zh_description": "r快速结账mmended amount的stock we have available on shop floor"
+  },
+  {
+    "abbreviation": "RYG",
+    "full_name": "Red, Yellow, Green",
+    "zh_full_name": "Red, Yellow, Green",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SCOH",
+    "full_name": "Supply Chain Operational Handbook",
+    "zh_full_name": "供应链运营手册",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SDS",
+    "full_name": "Store Demand System",
+    "zh_full_name": "门店需求系统",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SL-ID",
+    "full_name": "Sales Location ID",
+    "zh_full_name": "销售位置ID",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SLM",
+    "full_name": "Sales Location Management",
+    "zh_full_name": "销售位置管理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SLS",
+    "full_name": "Sales Location Structure",
+    "zh_full_name": "销售位置结构",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SGF",
+    "full_name": "Store Goods Flow",
+    "zh_full_name": "门店商品流",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SOP",
+    "full_name": "Standard Operating Procedures",
+    "zh_full_name": "Standa零售方向 Operating Procedures",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SOP4GH",
+    "full_name": "Standard Operating Procedures for Goods Handling",
+    "zh_full_name": "Standa零售方向 Operating Procedures用于Goods 处理",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SRP",
+    "full_name": "Store Replenishment Planning",
+    "zh_full_name": "门店补货规划",
+    "description": "",
+    "zh_description": ""
+  },
+  {
+    "abbreviation": "SRS",
+    "full_name": "Store Requirement System",
+    "zh_full_name": "门店 需求 系统",
+    "description": "",
+    "zh_description": ""
+  }
+]

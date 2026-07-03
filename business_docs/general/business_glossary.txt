@@ -1,0 +1,854 @@
+Abbreviation	Full Name	Description
+4A1K	4 Aces and 1 King	
+ACD	Automatic Call Distribution	
+ACT	Activity Area	
+ACV	Average Customer Value	
+AHT	Average Handling Time	
+AHT 	Average Handle Time	
+A&K	Aces &amp; Kings	
+ASAP	AfterSales Application	
+ASQ	Available Stock Quantity	
+ASSQ	Assigned Sales Space Quantity 	
+ATL	Authority to Leave	
+ATV	Average Transaction Value	
+AWOT	Älmhult Web Operations Team	
+AWS	Average Weekly Sold	
+BAT	Business Acceptance Test	
+BC	Business Capability	
+BCA	Business Capability Area	
+BCI	Business Configuration Implementation 	
+BCM	Business Customer Master 	
+BCOL	Breakout content order list	
+BIA	Business Impact Assessment	
+BIRA	Business Impact Risk Assessment	
+BN	Business Navigation 	
+BOH	Base On Hand	
+BRP	Big Room Planning	
+BRS	Business Requirements Specification	
+BSC	Balanced Scorecard	
+BSW	Business Solution Walkthrough 	
+BTI	Breath-Taking Item	
+BTS	Back To Stock	
+BU	Business Unit	
+BV	Business Validation	
+CA	Core Area	
+CAL	Commercial Activity Leader 	
+CATS	Card Transaction Services 	
+CBD	Corporate Base Data	
+CBS	Catalogue briefing process	
+C&C	Click & Collect	
+CC	Cash & carry	
+CCA	Customer Centric Approach	
+CCB	Change Control Board	
+CCD	Central Customer Distribution	
+CDA	Content Delivery Asset	
+CDC	Customer Distribution Centre	
+CDO	Customer Distribution Operations	
+CDOS	Customer Distribution Order Service   	
+CDU	Customer Distribution Unit 	
+CEC	Customer Experience Co-worker	
+CEM	Common Exchange Model	
+CEP	Country Establishment Plan	
+CFB	Customer Fulfillment Backbone	
+CFF	Customer Fulfillment 	
+CGR	Commercial Growth Reviews	
+CIA	Customer Item Availability	
+CIA	Confidentiality, Integrity and Availability	
+CIAM	Customer Identity Access Management	
+CIF	Critical Information Flow	
+CISAN	Center In Shape As New	
+CJP	Customer Journey Point	
+CLA	Common Landing Area 	
+CMF	Center Management Function	
+CMP	Customer Meeting Points 	
+CMS	Content Management System	
+CMWP	Custom Made Wallpanel	
+CMWT	Custom Made Worktop	
+CNP	Card Not Present	
+CNS	Cargo Network Services 	
+CoD	Cash on Delivery	
+COF	Critical Order Flow	
+COP	Central Order Point	
+COPQ	Cost of Poor Quality	
+CoS	Customer Order System	
+CP	Collection Point 	
+CPI	Consumer Price Index	
+CPP	Card Payment Platform 	
+CPS	Customer Picking Service	
+CPU	Central Processing Unit	
+CPU	Central Parcel Unit	
+CPV	Capacity Planning Variance	
+CQ	ClearQuest	
+CR	Change Request	
+CRA	Country Range Application	
+CRC	Co-worker Raising a Concern	
+CRG	Co-worker Resource Group	
+CRS	Common retail solution	
+C&S	Communication and Selling	
+CS	The checkout services - everything needed to checkout at IKEA (not just ikea.com).	
+CS	Common Sales	
+CSC	Customer Service Centre 	
+CSDF	Customer Service Data Foundation	
+CSE	Customer & Sales Exploration	
+CSI	Customer Satisfaction Index	
+CSM	Consignment	
+CTA	Call To Action	
+CTL	Canada Tax Location 	
+CTM	Customer Transaction Management 	
+CTQ	Critical To Quality	
+CUP	Centre up-grade	
+CWC	Co-Worker Committee	
+CWIS	Central Warehousing Information Service 	
+CWT	Custom Worktop planning Tool	
+CY 	Current Year 	
+DA 	Data Architecture	
+DC	Distribution Centre	
+DC 	Distribution Center 	
+DDC	Direct Delivery Customer	
+DDD	Democratic Design Days	
+DESQ	Daily Expected Sales Quantity	
+DISC	Discontinued	
+DMG	Distribution Market Group	
+DML	Data Management Leader	
+DMP	Delivery Management Platform - a project of insourcing last mile delivery route planning in some markets.	
+DoD	Definition of Done	
+DORS	Define Optimal Replenishment Solution	
+DR	Defect Report	
+DSM	Delivery Service Management	
+DSP	Demand Supply Planning 	
+DWP	Dimensions, Weights and Packaging	
+EA	Enterprise Architecture	
+EBV	Extended Business Validation 	
+ECO	Express Check Out 	
+EDM	Enterprise Data Management	
+EDS	End of Sales Date	
+EFT	Electronic Fund Transfer	
+EMPU	External Merchandise Pick Up 	
+EMPU	Full service are in stores with secondary building. Full name: External Merchandise Picking Unit	
+EPR	Extended Producer Responsibility	
+EPS	Electronic Payments Service	
+ESG	Environmental, Social and Governance	
+ESG	Environmental Social Governance	
+ESP	External Service Providers	
+EXPUP	External Pick Up Point	
+FAIR+	Findability, Accessibility, Interoperability, Reusability. Used referring to DATA	
+FCR	First Contact Resolution	
+F&CS	Fulfilment &amp; Core Services.	
+FCS	Fulfilment &amp; Core Services	
+FDP	Fulfillment Development Process 	
+FE	Front End	
+FF STO	Fulfilment Store	
+FIP	Fit In Progress	
+FL	Frontline	
+FLT	Forklift Terminal	
+FMM	Free Market Message	
+FMS	Fulfillment Management System	
+FOC	Free of Charge	
+FPOC	First Point Of Contact	
+FS	Full Serve	
+FT	Retail Flight Tower	
+GIT	Goods in Transit  	
+GO	Grand Opening	
+GPA	Global Project Approval	
+GPR	Generic Product	
+GPS	Global Purchasing System	
+GR 	Growth Review	
+GROG	Global Rollout Group	
+GTT	Third party vendor	
+GWG	Good-Will Gesture	
+GWI	Growth With Impact	
+HCP	Handle Customer Payment	
+HCS	Happy Customer Score	
+HDC	Home Delivery Code	
+HF	Home Furnishings	
+HFA	Home Furnishing Accessories 	
+HFDB	High Flow Distribution Centres	
+HSU	Home Shopping Unit	
+HUTI	Help us to improve	
+IB	IKEA Business 	
+IBCM	IKEA Business Capability Model	
+IBES	Intermediate Basic E-commerce Solution	
+IBN	IKEA Business Network - similar to IKEA Family, IBN is a loyalty program specifically for businesses.	
+IBS	IKEA Business Solution	
+ICAR	IKEA Core Area Rule	
+ICC	IKEA Centers China	
+ICF	Ingka Customer Foundation	
+ICM	IKEA Customer Master	
+ICMPP	IKEA Common Market Penetration Plan	
+ICOM	IKEA Communications	
+ICOW	IKEA Web Co-Worker Tool	
+ICP	IKEA Commerce Platform	
+ICSS 	IKEA Customer Satisfaction Survey 	
+IDP	Ingka Data Platform	
+IDSS	IKEA Decision Support System 	
+IF 	IKEA Food	
+IFAC	IKEA Franchise Advisory Council	
+IG	IKEA Group	
+IGnA	Identity Governance and Administration	
+IGP	IKEA Group Policy	
+IGR	IKEA Group Rule	
+IGS	IKEA Group Standard	
+IHP	IKEA Home Planner	
+IIS	Inter IKEA Systems	
+IKEA	Ingvar Kamprad Elmtaryd Agunnaryd	
+ILO	Inventory Logistics 	
+ILSE	IKEA Local Service	
+IOS	IKEA of Sweden	
+IOSP	IKEA Online Service Proxy	
+IOWS	IKEA Online Web Services	
+IPEX	IKEA Planning Experience	
+iPOS	IKEA point of sales	
+IPQ	Installation Price Quotation	
+IPS      	Indoor Positioning System	
+IRD	Interactive Room Design	
+IRW	IKEA Retail Web	
+ISAG	IKEA Supply AG	
+ISDP	Information Security and Data Privacy 	
+ISL	In-Store Logistics	
+ISOM	IKEA Sales Order Management	
+ISP	Information Sharing Principles	
+ITA	Immediate Take-Away	
+IT INC	IT Incident	
+ITM	IKEA Transport Management	
+IWF	IKEA Web Frontend	
+IWOW	IKEA Way of Working	
+JIT	Just in time picking 	
+KCI	Keep Customer Informed 	
+KPI	Key Performance Indicator	
+LAHR	Life At Home Report	
+LCD	Local Customer Distribution	
+LCM	Lifecycle Management	
+L&D	Learning and Development	
+LFDC	Low Flow Distribution Centres	
+LIA	Legitimate Interest Assessment	
+LL	Lessons Learned	
+LOC	Local Currency	
+LQR	Load Quality Report	
+LSC	Local Service Centre	
+LSP	Local Store Pages	
+LTI	Lead Time Indicator	
+LTL	Less-than Truckload	
+LwC	Living with children	
+LWO	Lead Work Organise 	
+MBCI	Major Business Critical Incident	
+MCDC	Market Customer Distribution Center 	
+MCET	Multichannel Expert Team 	
+MCIP	Multichannel Implementation Project 	
+MCTP	Multichannel Transformation Program  	
+MDB	Marketing Database	
+MDQ	Minimum delivery quantity	
+MEDS	Market End Date Sales	
+MFC	Most Functional Combinations	
+MFLU	Multifunctional Logistic Unit	
+MFLU 	Multifunctional Logistic Unit 	
+MIPL	Message In Product Listing	
+MOM	Minutes of Meeting	
+MPA	Main Promotion Area	
+MPD	Market Penetration Development  	
+MPP	Market Penetration Plan	
+MRC	Multiple Retail Country	
+MRP	Maximum Retail (Sales) Price	
+MRR	Merchandise Return & Recovery	
+MSFR	Market Sales and Fulfilment Report	
+MSSD	Market Sales Start Date	
+MVP	Minimal Viable Product	
+MW	Mobile Web	
+NDM	New Distribution Mode	
+NDR	Non-Delivery Report	
+NFR	Non-functional requirement	
+NIR	Non IKEA Retailers	
+NLP	New Lower Price	
+NPS	Net Promoter Score	
+NRD	Non Release Dependent	
+NVAC	Non Value-added contacts  	
+OCP	Order and Collection Point (PUOP)	
+OCR	OCcupancy Rate	
+OEDT	One Environment & Deployment Team	
+OKRs	Objectives & Key Results	
+OL	Order Line	
+OM	Output Management  	
+OM	Order Management	
+OMD	Omnichannel Market Development	
+OMP	Omni Meeting Points	
+OMS	Order Management system	
+OOA	Out Of Adherence	
+OOS	Out Of Stock	
+OPT	Optional	
+ORM	Operational Range Management	
+ORT	Operational Readiness Test	
+OSA	On Shelf Availability  	
+OTW	Open The Wallet	
+OYL	Organize your living	
+PA	Product Area	
+PAOM	People Administration & Org Management	
+PAOP	Plan and Order Point  	
+PbD	Privacy by Design	
+PBI	Problem Investigation 	
+P&C	People and Culture  	
+PCD	Product Change Date	
+PCD	Product change date	
+PCM	Product Change Management	
+PCMP	Physical Customer Meeting Points	
+PCO	Product Change Occasion	
+PCU	ParCel Unit	
+PED	Pin Entry Device 	
+PEDS	PIA End Date Sale	
+PEM	Product Engineering Manager 	
+PIM	Project Implementation Manager 	
+PIP	Product information page	
+PIV	Pre-Installation Visit	
+PLC	Project Life Cycle	
+PLP	Product Listing Pages 	
+PMA	Primary Market Area 	
+PMP	Physical Meeting Point	
+PNO	Payment No Order	
+PO	Project Office	
+POD	Project Order Documentation	
+POP	Proof of Purchase	
+POS	Point of Sale	
+POV	Point of View	
+PPE	Pre-production environment	
+PPE TS	Pre Production TeamSite	
+PPI	Purchasing Price Index	
+PPOT	People Operation Transformation	
+PPRs	Policies, Principles and Rules	
+PPSI	Plate Preparation Serving Instructions	
+PR 	Problem Report	
+PRA	Product Range Area	
+PRF	Producer Recycling Fund	
+PRI	Product Recovery Index 	
+PRIPS	Provide IKEA People with Solutions	
+PRQ	Pending Return Queue	
+PSSD	PIA Sale Start Date	
+PTAG	Printable Tag (for products)  	
+PTE	Project Test Environment	
+PU	Parcel Unit	
+PuOP	Pick up & Order Point 	
+PUP	Pick Up Point	
+PWI	Positioning With Impact	
+QDev	Quality Deviation	
+RC	Range Classification	
+RCDC	Regional Customer Distribution Center (CDC)	
+RCMP	Remote Customer Meeting Point	
+RD 	Retail direction 	
+RDO	Rota'd Day Off	
+RDT	Radio Data Terminals  	
+ReD	Retail Decision	
+REX	Range Experience	
+RFC	Reason For Contact	
+RIIG	Retailers Inside IKEA Group	
+RMA	Return Merchandise Authorisation	
+RMP	Retail Mix Price	
+ROI	Retail Order Information	
+ROIG	Retailers outside the IKEA Group	
+R&R	Ratings and Reviews	
+R&S 	Range and Supply 	
+RSI	Retail Supply Integration	
+RSL	Retail Sales Leader	
+RSP	Recommended Sales Price 	
+RSSQ	Recommended Sales Space Quantity 	
+RTBF	Right To Be Forgotten	
+RTE	Release Train Engineer	
+RTO	Rest To Order	
+RTR	Rest To Receive	
+RU	Retail Unit	
+RU	Release Update	
+S3	Sales | Supply | Support 	
+SAC	Service Action Case 	
+SAFE	Standards to Secure and Facilite Trade	
+SAMS	Service Action Management system	
+SAREC	Sales Reconciliation	
+SBF	Service Business Fulfilment  	
+SBS	Service Business Settlement 	
+SC 	Shopping Center	
+SDC	Store Development Council	
+SDM	Sales Discount Managemen	
+SDS	Store Demand System 	
+SEAS	Seasonal (range classification)	
+SF	SalesForce	
+SFM	Swedish Food Market	
+SFO	Service Fulfillment Operations 	
+SG	Steering Group	
+SGF	Store Goods Flow 	
+SGR	Sales Groups	
+SI	Sales Information	
+SISAN	Store In Shape As New	
+SKU	Stock Keeping Unit	
+SL	Service Level	
+SLA	Service Level Agreement	
+SLF	Service Level Fulfilment	
+SME	Subject Matter Expert	
+SO	Service Office  	
+SOIA	Sales Order Integration Adaptor 	
+SOIM	Sales Order Interaction Management	
+SOM	Sales Order Management	
+SORT	Sales Order Reporting Tool (SORT) is the PowerBi reporting solution that replaced COGNOS for iSell Reporting.SORT Start Page - Power BI	
+SOW	Statement of Work	
+SP	Store Pages	
+SPA	Sales Price Adjustment 	
+SPE	Sales Price Execution 	
+SPL	Service Proxy Layer	
+SPL	Sales Performance Leader	
+SPOC	Single point of contact 	
+SPR	Sales product	
+SQS	Service Quality Summary	
+SRM	Service Request Management	
+SSA	Sales & Supply Agreement (franchise)	
+SSC	Shared Service Center	
+SSC	Self Service Cabinet 	
+SSCO	Self serve checkout	
+SSD	Sales Start Date	
+SSL	Small space living	
+SSP	Sales Start Package	
+SSQ	Sales space quantity	
+STQ	Service Transition Quality	
+SU	Selling Unit	
+TBR	Tertial Business Review	
+TDM	Test Data Management	
+TDW	Test Delivery Walkthrough	
+TIC Code	Tax Item Category Code	
+TL	Tax Location 	
+TPDD	Tech - Product - Design - Data 	
+TRO	Time Restricted Offer	
+TSP	Transport Service Provider   	
+UAT	User Acceptance Test	
+UPI	Unified Payment Interface	
+USP	Unique Selling Proposition	
+UTG	utgång/outgoing	
+VAPS	Value Added Participation Share	
+VASS	Vertical Automated Storage Solution 	
+VCG	Value Creation Goal	
+VMR	Vendor Managed Replenishment	
+VSE	Value Stream Engineer	
+WC	Webchat	
+WED	Web, E-Commerce and Digital  	
+WHS	Warehouse Search	
+WIP	Work In Progress	
+WIS	Week In Stock	
+WK	Week	
+WoW	Ways of Working 	
+WSJF	Weighted Shortest Job First	
+XDK	eXperience Development Kit is a platform and framework for coworker web applications.	
+CCCC	Common Commercial & Communication Calendar 	
+KM	Key Movement	
+MPM	Meeting Place Manager	
+CX	Customer Experience	
+CE	Community Engagement	
+IWD	Internal Women's Day	
+IDAHOBIT	 International Day Against Homophobia, Biphobia, Interphobia, and Transphobia.	
+IDOP	International Day Of Play	
+SGF	Store Goods Flow,	 the mobile device we carry that allows us to check locations, space caps etc
+SLM	Sales Location Management.	 Also how you can check next in delivery date for products, space caps, locations etc.
+MHS	main menu before you access the online applications like SLM.	
+PTAG	Price Tag	
+BOH	Base on Hand Error	when the physical stock numbers don’t match up with the system numbers.
+BTI	Breath Taking Item	our lowest priced item in a group
+HFB	Home Furnishing Business	the different departments (etc: lighting, home organization, kitchens, bathshop
+PA	Product area. 	How products are grouped in the department, usually by function.
+EDS	End Date of Sale. 	The date given to discontinued products, after which we check to see if we can 440 them.
+ASSQ	the assigned sales space quantity. 	The amount of space we allocate to a product. Measured in either multipacks or pallets.
+RTS	Ready to sell	products that come in multipacks that are ready to sell without needing to be opened by co-workers or logs.
+OTC	Cashline	where the registers are
+ECO	Express Checkout	
+Open the Wallet/ MEA	Markethall Entrance Area	
+POS	Point of Sale	the cardboard we hang next to streamers to communicate sales or new lower price items.
+	Intranet	the Ingka co-worker portal (Inside IKEA).
+Goods Dom	Goods Dominance	the products displayed on the higher shelves around the departments
+	PTAG Room	Room in the corner of the main toilets where extra PTAG and Rack Label paper are stored.
+	Discon	Items that have been discontinued by IKEA. We will no longer be producing these items.
+	440	The process of writing off discontinued products. A form needs to be collected from Triple S.
+	Triple S (SSS)	Sales & Supply Support. The team responsible for managing sales orders and missing stock.
+	Steering	the team of managers who are responsible for leading the store. E.g. Sales Manager, Store Manager, HR
+	Invent	The team that investigates BOH’s/ missing stock.
+	390	The process of writing off products that are damaged.
+	310	The process of writing off display products.
+	Add ons	Products that go together, and are merchandised together- E.g. Globes with lamps, powerboards with electrical products.
+	Racking Room	The room in the back of the P1 carpark with spare racking supplies.
+	Warehouse	the self-serve warehouse that stores all of the flatpack products.
+	Activity area’s	the open space between the aisles in the middle of the warehouse where we merchandise top selling products.
+	Recovery/ AS IS	the team responsible for selling slightly damaged/ open products and customer returns. They also repackage open products for sales. AS IS is the department where customers can shop these products.
+	Loose hands room	the room where products that customers leave in other departments are taken. We must check if the trolley for our department needs to be taken when we start our shift and after breaks.
+	The Jack	the pallet jack. Used for moving pallets around the store.
+	Co	Worker (food)- The Co-Worker restaurant where we take our breaks.
+	CommIn	The Communication and Interior Design team who create sales vitality areas and room sets.
+	VM	Visual merchandiser. The team that does department displays and coordination areas.
+	Room Set	An area in the showroom that is set up like a functioning room in a house.
+	First 4	the first 4 room sets you see when you enter the showroom from the main entrance.
+	HR/ People and Culture	IKEA's human resources team. Consisting of Paula, Aaron and Roola. They are responsible for hiring new co-workers, uniforms, etc
+	Logs	the logistics team. The team who replenish sales stock and work with the prenote.
+	Pickers	the team who ‘picks’ click and collect orders for customers.
+	Full	serve – full-serve items have a contact staff yellow tag. Usually large items that customers can’t just take from the warehouse themselves. Needs a full-serve order to be printed by the help desk in the self-serve warehouse.
+	Handover	happens in the morning, where sales co-workers assist logs with fitting in the stock that has come from buffer or on a truck.
+	Buffer	the stock ‘in the air’- kept in pallets high up in the warehouse and brought down to replenish sales stock.
+	Running Cardboard/ Cardboard run	taking cardboard out in a blue bin at the end of the night and putting it in the compactor.
+	Customer (food)	the customer restaurant. Where our morning huddle is usually held.
+	Morning huddle	the informal meeting that happens before the store opens each morning where daily messages are read out.
+	Horizontal & Vertical Merchandising	How we set up the stock on the racking.
+	Compactor	the cardboard compactor.
+	Bungie’s	the wire we stretch across the grid to hang streamers from.
+	Sales duty manager	the manager responsible for looking after the sales department each day.
+	Duty manager	the point of contact for the whole store each day, only to be contacted if sales duty manager isn’t available.
+	The Grid	the grid system on the roof that helps us locate products in the store.
+	Flex Quantity	the amount of stock we can take over our ASSQ- this figure is generated by the system, not co-workers.
+	Streamer	the piece of paper we hang to communicate new lower prices and sale items.
+	Banner	the largest paper communication we use in the department to draw attention to top selling items and sale items.
+	A4	smaller pieces of paper that we hang to give information about products, or can be used in place of a streamer.
+	POS	Stands for Point of Sale. The signs we hang next to streamers that draw in the customers attention, e.g. New signs, sale signs.
+	Story Sign	The paper that hangs next to some streamers that provides background on the product- e.g. hanging a sign that gives information about bamboo next to a bamboo lamp shade.
+	The Dock	where the compactor and blue bins are kept. This is the area where the stock from trucks first enters the store. Also where we can keep stock that we don’t want to send to buffer, but we also don’t want on the shop floor for a few days.
+	Park	stock that has arrived in the store from a truck but hasn’t been sent to buffer or the shop floor.
+	Backflow	stock that can’t be sent to buffer because the quantity is too low. Also stock that comes in a mixed pallet in the morning. E.g. 3 multipacks or less, or a half pallet or less of stock.
+SEA	Showroom Entrance Area	
+	SR01	Living Room
+	SR02	Storage
+	SR03	Workspaces
+	SR04	Wardrobes
+	SR07	Kitchen
+	SR08	Dining
+	SR09	Children's
+	MH06	Bathroom
+	MH10	Lighting
+	MH11	Textiles
+	MH12	Bed textiles
+	MH13	Rugs
+	MH14	Cooking
+	MH15	Eating
+	MH16	Home Decoration
+	MH18	Home Organisation
+MEA	Markethall Entrance Area	
+MHOW	Markethall Open the Wallet	
+OTCL	Cashline 	
+ALM	Application Lifecycle Management	HP ALM Test Management software
+APAC	Asia and Pacific	
+ART	Agile Release Train	
+ASR	Administration Support Retail	
+ASTRO	WMS used within IKEA's DTs and CDCs	Consafe Logistics Sweden: Pick, Pack, Dispatch
+AT	Acceptance Test	
+ATG	Art TechCFUnology Group, owned by Oracle 	ATG's solutions provide merchandising, marketing, content personalization, automated recommendations, and live-help services
+Athena	Master Data System	
+ATM	Acceptance Test Manager	
+AU	Australia	Standard country code
+AVT		
+BAT	Business Acceptance Test	
+BCC	Business Control Center	
+BCI	Business Configuration Implementation	The team responsible for engaging with the country to train users, give onboarding information and drive the process for generating business data/parameters including the decision making
+BE	Belgium	Standard country code
+BUA	Business Unit Addresses	
+CA	Capability Area	
+CAS (Endeca)	Content Acquisition System	
+CBD	Corporate Base Data 	Corporate information maintenance system 
+CCB	Change Control Board	
+CCD	Central Customer Distribution	
+CCT-M		
+CDC	Customer Distribution Centre	A ‘central’ logistics unit that for lead time, economical and/or availability reasons, is the first choice to execute picking, packing and dispatch activities, for orders, generated in the Store and by the Customer on line to be delivered to a Customer’s requested address or ‘Pick Up point’, with a defined geographical area. The range available is primarily furniture.
+CDN	Content Delivery Network (Cache)	
+CDOS	Customer Distribution Operation Support 	Department monitoring customer orders.
+CDU	Customer Deliver Unit	
+Centiro 	Centiro Solutions AB	
+CFB	Customer Fulfilment Backbone 	
+CIAM		
+CLM	Collaborative Lifecycle Management	A set of integrated tools that work together to deliver requirements management, quality management, change and configuration management.
+CNS	Cargo Network Services	Legacy transportation solution
+Cognos	IBM Reporting tool – SQL-DB	IBM Cognos 8 Controller is a financial consolidation software that supports the complete close, consolidate & report process
+Corby	Landscape system	
+COS	Customer order system	
+Co-worker	Co-worker	This refers to an IKEA employee, but is typically used as a reference for store or warehouse staff.
+CSC	Customer Support Centre	
+CPU	Central Parcel Unit	
+CQ	ClearQuest	IBM-Tool for project task tracking (e.g. change requests & defects)
+CRSS	Change Request Solution Specification	
+CSM	Critical Situation Manager	Responsible for a MBCI
+CTE	Common Test Environment	
+CTEF	Common Test Environment Functional	
+CWIS	Central Warehousing Information Service	
+DA	Design Authority	
+DBA	Database Administrator	
+DC	Data Centre	
+DT / DC	Distribution Terminal / Distribution Center	Warehouse that replenishes IKEA Stores and CDCs
+DDC	Direct Delivery to Customer 	Orders directly delivered from supplier as home deliveries to end customer with trans-shipment at CDC terminal and hub.
+		Articles that are either produced only when a customer has placed an order or articles that are stocked at the supplier
+DEDU		
+DMG	Distribution Mix Group.	Purchase price of a product, depending on its distribution method.
+DO	Delivery Options	
+DPOP	Develop the Product Offer Process	
+DS	Distribution Service	
+DT / DC	Distribution Terminal / Distribution Center	Warehouse that replenishes Stores.
+DTE	Developer Test Environment	
+DTS	DTS Holding Sp. z o.o.	A Transport Service Provider in Poland
+DUC	Design Use Case	
+DVM	Data Value Map	
+DWP	Dimension Weight & Packaging	
+E2E	End-to-End	
+EAI	Enterprise Application Integration	
+ECDD	Estimated Customer Delivery Date	
+e-Comm	e-Commerce	
+EDS	End Date Sales	End Date Sales, the last day a product should be sold
+EMEA	Europe, Middle East and Africa	
+ESP	External Service Provider	
+FeX		
+FIT	Feature Interaction Test	
+FR	Functional Requirements	
+FS	Files System	
+Fulfilment Store	Fulfilment Store	A fulfilment store is an IKEA store given the extra task, based either lead-time considerations towards the customer and/or by economic reasons, to be the first choice to execute “picking & dispatch” services for Customer Orders, both generated in the store and by customers on-line; within a pre-defined geographical market and distribution area.
+GCT	Global Configuration Team	It delivers EU Store Orders and eCom, which Cutovers are part of and also SOM WIP, iSell, iSOM, IIP, NWP etc.
+GDPR	General Data Protection Regulation	Live 25-May-2018
+GINT		
+GPP	Global Parcel Project	
+GPS	Global Purchasing System	An application for purchasing and legal department to allow the handling of purchase orders and consignment flow.
+GRP	Global Release Programme	
+HLD	High Level Design	
+HSG	Handling and Storage of Goods	
+IBIS	IKEA Business Intelligence System	
+IBES	Intermediate Basic Ecommerce Solution	Interim solution at the country level to support online purchases, but requiring customers to “click and collect”. Typically used with IRW It will eventually be de-commissioned.
+IBS	IKEA Business Solution	
+ICH	ICP Content Hub	
+ICI	Integration Contract Information	
+ICN	IKEA Corp Network	Firewall, LAN etc
+ICM	IKEA Customer Master	
+ICOW	Co-Worker frontend 	
+ICP	Ikea Commerce Platform	This is catch all term for the ecommerce platform with New Web as the base.
+ID	Integration Design	
+iDesk	iDesk is the name for BMC Remedy IT	A tool that uses the ITIL v.3 foundation and provides IKEA a base for IT Service Management
+IDRS	IKEA Data Routing System	Integration solution used by IKEA for a number of year. Currently in the process of being replaces
+IE	Ireland	Standard country code
+IHP		
+IIP	IKEA Integration Platform	
+IKEA	Ingvar Kamprad Elmtaryd Agunnaryd	
+IKSC	IKEA Service Center	
+ILT	Indicative Lead Time	
+IOPG	IKEA Online Payment Gateway	
+IoS	IKEA of Sweden	
+IOWSP	Online Web Services Proxy	
+IPOS	IKEA Point of Sale	
+IPPE	IKEA Pre-production Environment	
+IPS	IKEA Procurement Solution	
+IPT	Integrated Performance Test	
+iPTE	Integrated Project Test Environment	More relaxed change control. Adherence to guidelines is based on self-control.
+IRW	IKEA Retail Web	This is the ‘old’s style ecommerce platform. Although some countries will adopt this platform initially, e intention is for it to be decommissioned in the near future.
+ISAG	IKEA Supply AG	Owner of all goods in DT’s and CDC’s worldwide
+ISAG DW	IKEA Supply AG Data Warehouse 	
+ISC	Integration Service Center	
+Isell	Sales order application used in stores and contact centre. Also providing back end sales order management functionality towards current IKEA web site (IRW) and SAMS	
+ISOM	IKEA Sales Order Management	
+ISS	Integration (or Interface) Service Specification 	
+ITAT	IT Acceptance Test	
+ITF	IT Foundation (proxy)	
+ITM	IKEA Transport Management	
+ITSA	IT Solution Analyst	Role on IKEA side. Responsible for IT Requirements for QG2 and CRSS approval
+IWF	IKEA Web Frontend	
+JAZZ	aka CLM - IBM test tool	Test-Tool eCommerce IBM Toolset
+KR	South Korea	Standard country code for Republic of Korea (ROK)
+KCI	Keep Customer Informed	Communication with Customer, emails, sms
+Last Mile	Last Mile	Used with reference to the last transport leg e.g. from the hub to the customer. Last Mile is the delivery network that exists between LSC and customer doorstep.
+LATM	Launch Acceptance Test Manager	Revised version of term RATM.
+LCM	Local Component Model	
+LCR	Launch Control Room	
+LIP	Local Integration Point	LIP is an integration point. Provided and maintained by IKEA Integration Service Center (ISC). Used only for integration - has no logic
+LLD	Low Level Design	
+LPT	Launch Planning Team	
+LSC	Local Service Center (Hub)	Usually a holding room in a Store or a small warehouse owned and operated by the local Transport Service Provider in order to consolidate and merge orders for the last mile delivery
+LTD	Launch Test Description	
+LUEP	Logistics Unit Establishment Process	It describes the activities during an Establishment Project on a high level. The reader finds information how to conduct a site search, establish a new logistic unit or to extend, rent or retrofit a building.
+MBCI	Major Business Critical Incident	Any disruption in PROD (not test environments!) which causes impact on sales/revenue/co-worker/customer can be classified as an MBCI and will allow for Operations to free up a organisation to drive it to solution including an CSM, who will be the ‘incident lead’ and has extended mandate to resolve the incident
+MCDN	Multichannel Distribution Network	For example:
+		Multichannel Distribution Network - Central Europe (MCDN-CE)
+MCSDA	Multichannel Service Delivery Area	
+MCT	Multichannel Transformation 	
+MCTP	Multichannel Transformation Programme	
+MDB	Marketing database built on country databases and Cognos and Epsilon Campaign Manager.	
+MFC	Material Flow Control (Management)	
+MFLU	Multifunctional Logistics Unit	
+MFU	Multiple Fulfilment Unit	
+MHS	M	
+MLSS	Multichannel Logistics Setup for Stores	
+MoM	Minutes of Meeting	
+MTE	Multiple Test Environments	
+MVP		
+NCP	Network and Capacity Planning	It is a system that consists of Supply Chain matrix and Capacity Planning.
+NFR	Non Functional Requirements	
+NFT	Non Functional Tests	
+NWP	New Web Platform	New web and ecommerce platform which will ultimately replace IRW.
+OCH	Oracle Customer Hub	
+ODI	Oracle Data Integrator	
+OEDT	One Environment Deployment Team	
+OEDU	One Environment & Deployment Unit	
+OLA	Operational Level Agreement	
+OMS	Order management system	
+OPAM	Operational Architecture Model	It describes the technical architecture
+OPP 	Online Payment Process	
+ORT	Operational Readiness Test	
+OSB	Oracle Service Bus	
+OSS	Operations & Shared Services	
+Pbi		Pbi problem indication warum problem
+Pke		Pke problem known error weiß was für ein prolem
+Pr		Pr problem report wird mit release geliefert durch developer
+PAT	Production Acceptance Test	
+PBI	Problem Indication	The first step to identify that a problem exists and why. (Predecessor of PKE and PR)
+PCI DSS	Payment Card Industry Data Security Standard	
+PDI	Project Directive	Target direction for a project (after pre-study). Contains time line. Steering committee to decide on this project directive.
+PGLS	Post Go Live Support	
+PKE	Problem Known Error	The problem is acknowledged, but not fixed yet. (Successor of PBI and predecessor of PR)
+PI	Project Increment	
+PIP	Product in page	
+PL	Poland 	Standard country code
+PL	Public Launch	
+PMA	Primary Market Area	
+PMR	IBM Technical Support Problem Management Record	
+PO	Product Owner	
+PPE	Pre-production environment (non-functional)	
+PR	Problem Report	Developers have fixed the issue and it is solved with the next release. (Successor of PBI and PKE)
+PRA	Product Risk Analysis	
+PROD	Production environment	
+PT	Performance Test	
+PTE-DEV	Project Test Environment Development	
+PTE-F	Project Test Environment Functional	
+PTE-TST	Project Test Environment Test	
+PuP	Pick up Point	
+QA	Quality Analyst	
+QC	Quality Center 	Now called HP ALM.
+QTP	Quick Test Professional 	Now called HP UFT.
+RATM	Release Acceptance Test Manager 	Superseded by the term LATM.
+RIX	Retail information Exchange contains range and price information as well as stock availability and calculations of stock availability on BU level	
+RLD	Release Launch Description	
+RIIG	Retailers Inside IKEA Group	
+ROIG	Rest of IKEA Group	
+ROIG	Retailers Outside IKEA Group	
+RTD	Release Test Description	
+RtD	Ready to Deploy	
+RtR	Ready to Release	
+RtS	Ready to Support	
+RU	Russia	Standard country code 
+RU	Regional Unit	
+SAD	Software Architecture Document	
+SAF-T		
+SAMS		
+SBC	Sterling Business Center	
+SBF	Service Business Fulfilment	
+SBI	Sterling Business Intelligence	
+SCM		
+SD	Solution Design	
+SDM3 (SDMMM)	Service Delivery Management Maturity Model	
+SELL 		
+SIT	System Integration Test	
+SLF	Service Level Fulfilment	Application Management (AM
+SOA	Service Oriented Architecture	
+SOF	Sales Order Fulfilment	
+SOIA	Sales Order Integration Aggregation	
+SOM	Sales Order Management	
+SOM WIP	Warehouse Integration Project	Astro, Centiro, CWIS
+SPI	Sensitive Personal Data	
+SPOC	Single Point of Contact	
+SPR	Sales Product	Article numbers that were created out of other articles that are in the same set, e.g. sofa + sofa cover.
+SQS	Service Quality Summary	
+SRD	Solution Release Description	
+SRM	Service Request Management	iDesk
+SSC	Shared Services Center	
+ST	System Test	
+STMS	new IKEA Transport Management System	STMS is planned to replace the legacy transportation solution ‘CNS’
+SV	Service Virtualization	
+SV&T	Service Validation & Testing	
+T#	Tertial	Refers to a set range of months within a company's financial/fiscal/operating Year. Where ‘Quarter' refers to four 3-months periods, ‘Tertial’ refers to three 4-months periods.
+TAL	Target Application Landscape	
+TA	Test Automation	
+TC	Test Center	
+TDM	Test Data Management	
+TM	Test Manager or Test Management	
+Trunk Line	Trunk Line is the delivery network that exists between CDC and LSC.	
+TSP	Transport Service Provider	Not ‘Transport & Service Provider’.
+UAT	User Acceptance Test	
+UFT	Unified Functional Testing 	Formerly called QTP, an HP tool for test automation.
+UIT	User Interaction Test	
+UOM		
+VICO	Virtual Customer Orders 	Connects IKEA systems with the warehouse management system (ASTRO) which plan and pick sales orders into consignments.
+VS	Value Stream	
+VIP	Validation in Production 	
+WCS	Web Center Sites	
+WED	Web eCommerce Digital	
+WGC	Warehousing Global Console	Central information and control tool beyond multiple DTs/CDCs. Includes rules and priorities
+WIP	Work In Progress	
+WIS	Warehouse Information Service	
+WMS	Warehouse Management System	
+WTP	Warehouse Technical Platform	
+ACR	Accountable; Responsible; Contributor	
+AOS	Add-On Sale	
+ASSQ	Assigned Sales Space Quantity	The amount of articles assigned Sales Locations in store.
+AVIN	Availability Information	
+BTI	Breath Taking Item	
+CA	Core Area	
+CCI	Customer & Consumer Insights	
+CDC	Customer Distribution Centre	
+CEA	Customer Experience Activity	
+CFB	Customer Fullfilment Backbone	
+CFF	Customer Fullfilment Flow	
+CMP	Customer Meeting Point	
+COF	CPS Operational Figures	
+COPQ	Cost of Poor Quality	
+COS	Customer Order System	
+CP	Consolidation Point	
+CPA	Customer Perceived Availability	
+CPS	Customer Picking Service	
+CPT	Customer Process Time	
+CRS	Common Retail Solution	
+CSLS	Central Sales Location Structure	
+CSP	Common Store Planning	
+CT	Commercial Team	
+CWT 	Customer Waiting Time (for Handout)	
+DC	Distribution Centre	
+DD	Direct Delivery	
+DDC	Direct Delivery Customer	
+DDP	Direct Delivery Point	
+DFR	Density & Filling Rate	
+DMD	Demand	
+DRP	Distribution Requirements Planning	
+DSP	Demand & Supply Planning	
+DTFP	Door to Floor Point	
+DTFP	Door to Floor Point +	
+DWP	Dimension, Weight & Packaging	
+EDS	End Date Sale	
+ELF	European Low Flow	
+EWS	Expected Weekly Sales	
+FMS	Fulfilment Management Solutions	FMS is the system infrastructure which will replace MHS 
+GM	Gross Margin	Percentage Profit after taking away cost to make
+GNC	Global Naming Convention	
+HDC	Home Delivery Code	
+HFB	Home Furnishing Business	
+IOS	IKEA of Sweden	
+IRL	Individual Replenishment Level	
+ISA	Internal Service Agreement	
+KPI	Key Performance Indicator	
+LSC	Local Service Centre	
+LSLS	Local Sales Location Structure	
+MAA	Merchandise Administrative Application	
+MHE	Mechanical Handling Equipment	
+MHS	Mobel Hus System	
+MM	Market Manager	
+MOH	Max-On-Hand	
+NCA	Non Conformity Advisory	
+OAF	One Aligned Forecast	
+OMQ	One More Question	Asking 1 more question to clarify details can make the difference between a bad or good customer experience
+OSA	On-Shelf Availability	
+OTD	On-Time Delivery	
+OTW	Open The Wallet	
+PA	Product Area	
+PCM	Product Change Management	
+PI	Performance Indicator	
+PMA	Primary Market Area	
+PPT	Picking Process Time	
+PSS	Physical Store Structure	
+PTAG	Price Tag	
+RA	Range Area	
+RDT 	Radio Data Terminal	
+RP	Replenishment Point	
+RS	Range Structure	
+RSSQ	Recommended Sales Space Quantity	The recommended amount of stock we have available on shop floor
+RYG	Red, Yellow, Green	
+SCOH	Supply Chain Operational Handbook	
+SDS	Store Demand System	
+SL-ID	Sales Location ID	
+SLM	Sales Location Management	
+SLS	Sales Location Structure	
+SGF	Store Goods Flow	
+SOP	Standard Operating Procedures	
+SOP4GH	Standard Operating Procedures for Goods Handling	
+SRP	Store Replenishment Planning	
+SRS	Store Requirement System	
